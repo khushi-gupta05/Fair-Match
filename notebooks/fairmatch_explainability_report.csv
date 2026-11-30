@@ -1,0 +1,961 @@
+candidate_id,job_id,transformer_score,transformer_rank,fairness_aware_rank,matched_skills,missing_skills,skill_coverage,explanation
+C000017,job000,0.7865445613861084,1,1,"flask, python",sql,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000027,job000,0.78401780128479,2,2,flask,"python, sql",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000063,job000,0.7753400802612305,3,6,python,"flask, sql",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000014,job000,0.7688508629798889,4,7,"python, sql",flask,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000033,job000,0.767418622970581,5,8,"python, sql",flask,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000016,job000,0.7533773183822632,6,3,flask,"python, sql",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000065,job000,0.7527989149093628,7,9,"flask, python",sql,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000031,job000,0.7505835890769958,8,10,"flask, python, sql",None detected,1.0,Detected 3 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000003,job000,0.7475759387016296,9,4,"python, sql",flask,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000051,job000,0.7470018863677979,10,5,flask,"python, sql",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000048,job000,0.7452459335327148,11,11,"python, sql",flask,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000037,job000,0.7442961931228638,12,12,"python, sql",flask,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000045,job000,0.7393507957458496,13,13,"flask, python, sql",None detected,1.0,Detected 3 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000035,job000,0.7356272339820862,14,14,flask,"python, sql",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000006,job000,0.7347648739814758,15,15,"flask, python",sql,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000070,job000,0.7317736148834229,16,16,"python, sql",flask,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000042,job000,0.73088538646698,17,17,"flask, python",sql,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000032,job000,0.7306064367294312,18,18,python,"flask, sql",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000024,job000,0.7274808287620544,19,19,python,"flask, sql",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000056,job000,0.7269823551177979,20,20,"flask, sql",python,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000034,job000,0.7232533693313599,21,21,"flask, python",sql,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000026,job000,0.7227776050567627,22,22,None detected,"flask, python, sql",0.0,Detected 0 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000028,job000,0.7213521003723145,23,23,"flask, python",sql,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000001,job000,0.7191118001937866,24,24,"flask, python",sql,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000039,job000,0.7190118432044983,25,25,"flask, sql",python,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000047,job000,0.7185344099998474,26,26,sql,"flask, python",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000053,job000,0.7159900665283203,27,27,"python, sql",flask,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000050,job000,0.7125036716461182,28,28,python,"flask, sql",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000076,job000,0.7119998931884766,29,29,sql,"flask, python",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000022,job000,0.7049860954284668,30,30,"flask, python",sql,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000075,job000,0.700804591178894,31,31,"python, sql",flask,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000061,job000,0.6968719363212585,32,32,python,"flask, sql",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000002,job000,0.6965191960334778,33,33,"flask, sql",python,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000020,job000,0.6957929134368896,34,34,"python, sql",flask,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000029,job000,0.6957780718803406,35,35,"python, sql",flask,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000067,job000,0.6941589713096619,36,36,python,"flask, sql",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000062,job000,0.6917355060577393,37,37,"flask, sql",python,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000041,job000,0.6843169331550598,38,38,sql,"flask, python",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000071,job000,0.6836477518081665,39,39,"flask, python",sql,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000010,job000,0.6826121807098389,40,40,"flask, sql",python,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000052,job000,0.68201744556427,41,41,python,"flask, sql",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000000,job000,0.6791185736656189,42,42,None detected,"flask, python, sql",0.0,Detected 0 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000038,job000,0.6773406267166138,43,43,flask,"python, sql",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000057,job000,0.6745198965072632,44,44,"flask, sql",python,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000007,job000,0.6736130714416504,45,45,sql,"flask, python",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000018,job000,0.67271888256073,46,46,None detected,"flask, python, sql",0.0,Detected 0 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000055,job000,0.6688007116317749,47,47,None detected,"flask, python, sql",0.0,Detected 0 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000064,job000,0.6673601269721985,48,48,None detected,"flask, python, sql",0.0,Detected 0 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000069,job000,0.6670435667037964,49,49,python,"flask, sql",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000044,job000,0.6649892926216125,50,50,flask,"python, sql",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000009,job000,0.6627774238586426,51,51,flask,"python, sql",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000054,job000,0.6620264053344727,52,52,None detected,"flask, python, sql",0.0,Detected 0 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000023,job000,0.6601883172988892,53,53,None detected,"flask, python, sql",0.0,Detected 0 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000060,job000,0.6595076322555542,54,54,"flask, sql",python,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000059,job000,0.6583519577980042,55,55,flask,"python, sql",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000036,job000,0.6512327790260315,56,56,flask,"python, sql",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000013,job000,0.6412138938903809,57,57,"flask, python",sql,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000072,job000,0.636196494102478,58,58,None detected,"flask, python, sql",0.0,Detected 0 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000025,job000,0.6334510445594788,59,59,sql,"flask, python",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000021,job000,0.6261802911758423,60,60,None detected,"flask, python, sql",0.0,Detected 0 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000049,job000,0.625199556350708,61,61,"flask, sql",python,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000058,job000,0.6250984072685242,62,62,"flask, sql",python,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000068,job000,0.6225113868713379,63,63,flask,"python, sql",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000012,job000,0.6126281023025513,64,64,"flask, sql",python,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000015,job000,0.6065257787704468,65,65,python,"flask, sql",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000066,job000,0.6025672554969788,66,66,None detected,"flask, python, sql",0.0,Detected 0 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000004,job000,0.5966821908950806,67,67,"flask, sql",python,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000078,job000,0.5954797267913818,68,68,None detected,"flask, python, sql",0.0,Detected 0 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000073,job000,0.5918365120887756,69,69,"python, sql",flask,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000040,job000,0.5897732973098755,70,70,"flask, python, sql",None detected,1.0,Detected 3 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000005,job000,0.5884984731674194,71,71,None detected,"flask, python, sql",0.0,Detected 0 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000074,job000,0.587613582611084,72,72,"flask, sql",python,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000079,job000,0.5770562887191772,73,73,sql,"flask, python",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000043,job000,0.572080135345459,74,74,None detected,"flask, python, sql",0.0,Detected 0 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000077,job000,0.5626920461654663,75,75,None detected,"flask, python, sql",0.0,Detected 0 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000019,job000,0.557465672492981,76,76,sql,"flask, python",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000030,job000,0.5447928309440613,77,77,sql,"flask, python",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000011,job000,0.5404268503189087,78,78,sql,"flask, python",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000008,job000,0.5359963178634644,79,79,None detected,"flask, python, sql",0.0,Detected 0 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000046,job000,0.4877522587776184,80,80,sql,"flask, python",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000122,job001,0.7828024625778198,1,1,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000104,job001,0.7766456604003906,2,6,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000138,job001,0.7699673175811768,3,7,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000110,job001,0.7690727114677429,4,8,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000094,job001,0.7641531825065613,5,9,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000081,job001,0.7633916139602661,6,2,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000123,job001,0.7631073594093323,7,10,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000128,job001,0.7628273963928223,8,3,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000136,job001,0.7623196840286255,9,11,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000097,job001,0.7621602416038513,10,12,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000102,job001,0.7604547142982483,11,13,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000121,job001,0.759517252445221,12,14,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000145,job001,0.758753776550293,13,15,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000144,job001,0.758622407913208,14,16,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000091,job001,0.7582653760910034,15,17,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000146,job001,0.7571241855621338,16,4,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000085,job001,0.7569246888160706,17,18,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000153,job001,0.7568172216415405,18,19,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000159,job001,0.755989670753479,19,20,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000132,job001,0.753909707069397,20,21,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000113,job001,0.7493283748626709,21,5,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000083,job001,0.748389720916748,22,22,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000139,job001,0.7444858551025391,23,23,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000099,job001,0.743155837059021,24,24,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000149,job001,0.7379213571548462,25,25,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000105,job001,0.7349519729614258,26,26,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000158,job001,0.7315148115158081,27,27,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000112,job001,0.7284119129180908,28,28,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000096,job001,0.7281551361083984,29,29,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000114,job001,0.7214818596839905,30,30,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000135,job001,0.7209782600402832,31,31,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000119,job001,0.7191184759140015,32,32,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000141,job001,0.7183218002319336,33,33,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000109,job001,0.7179123163223267,34,34,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000120,job001,0.7165340185165405,35,35,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000082,job001,0.7143193483352661,36,36,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000106,job001,0.7118536233901978,37,37,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000143,job001,0.7099764347076416,38,38,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000140,job001,0.7072043418884277,39,39,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000125,job001,0.703475832939148,40,40,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000116,job001,0.7025192379951477,41,41,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000100,job001,0.7015964984893799,42,42,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000148,job001,0.6985251903533936,43,43,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000111,job001,0.6959776878356934,44,44,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000127,job001,0.693199634552002,45,45,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000107,job001,0.6930487155914307,46,46,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000126,job001,0.6908022165298462,47,47,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000090,job001,0.6901730895042419,48,48,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000086,job001,0.690090537071228,49,49,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000087,job001,0.6892050504684448,50,50,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000134,job001,0.6885206699371338,51,51,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000092,job001,0.6882078647613525,52,52,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000150,job001,0.6871666312217712,53,53,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000095,job001,0.6862132549285889,54,54,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000137,job001,0.6788719892501831,55,55,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000108,job001,0.6776416897773743,56,56,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000098,job001,0.6759508848190308,57,57,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000093,job001,0.6711840629577637,58,58,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000131,job001,0.6709628105163574,59,59,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000155,job001,0.6647816896438599,60,60,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000080,job001,0.659988284111023,61,61,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000133,job001,0.6533367037773132,62,62,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000124,job001,0.6508486270904541,63,63,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000101,job001,0.6479384899139404,64,64,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000142,job001,0.6478980183601379,65,65,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000118,job001,0.6476559638977051,66,66,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000084,job001,0.639373779296875,67,67,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000103,job001,0.6375267505645752,68,68,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000152,job001,0.6354655027389526,69,69,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000130,job001,0.6281070709228516,70,70,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000089,job001,0.6130422353744507,71,71,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000117,job001,0.611583948135376,72,72,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000157,job001,0.6066942811012268,73,73,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000088,job001,0.596900999546051,74,74,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000154,job001,0.5901666283607483,75,75,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000129,job001,0.5849747657775879,76,76,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000151,job001,0.5772925615310669,77,77,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000156,job001,0.5556188225746155,78,78,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000115,job001,0.5471903085708618,79,79,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000147,job001,0.5423192381858826,80,80,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000211,job002,0.7464956641197205,1,6,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000195,job002,0.741974949836731,2,7,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000229,job002,0.7376508712768555,3,8,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000188,job002,0.7376364469528198,4,1,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000235,job002,0.7312265038490295,5,9,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000214,job002,0.7273356318473816,6,10,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000178,job002,0.723943829536438,7,2,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000230,job002,0.7201802730560303,8,3,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000216,job002,0.7174863219261169,9,11,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000201,job002,0.7157521843910217,10,12,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000190,job002,0.7122082710266113,11,13,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000232,job002,0.7073162794113159,12,14,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000163,job002,0.7052410840988159,13,4,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000205,job002,0.7035861015319824,14,5,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000217,job002,0.7006075978279114,15,15,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000223,job002,0.6864500641822815,16,16,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000185,job002,0.6857283115386963,17,17,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000186,job002,0.6846939325332642,18,18,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000220,job002,0.6846199035644531,19,19,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000200,job002,0.6830735206604004,20,20,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000169,job002,0.6827989816665649,21,21,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000224,job002,0.6827576756477356,22,22,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000172,job002,0.6765947937965393,23,23,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000199,job002,0.6705487966537476,24,24,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000174,job002,0.6697219610214233,25,25,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000213,job002,0.6657007932662964,26,26,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000212,job002,0.6646654605865479,27,27,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000193,job002,0.6645123362541199,28,28,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000202,job002,0.6599453687667847,29,29,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000225,job002,0.6553927659988403,30,30,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000239,job002,0.6545089483261108,31,31,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000181,job002,0.6530829668045044,32,32,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000204,job002,0.651580274105072,33,33,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000203,job002,0.6491075754165649,34,34,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000210,job002,0.6487358212471008,35,35,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000237,job002,0.6485613584518433,36,36,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000207,job002,0.6469777226448059,37,37,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000182,job002,0.6411122679710388,38,38,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000222,job002,0.6366187930107117,39,39,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000164,job002,0.6357333064079285,40,40,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000208,job002,0.6348680853843689,41,41,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000180,job002,0.6336199045181274,42,42,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000191,job002,0.6330541968345642,43,43,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000184,job002,0.6327889561653137,44,44,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000227,job002,0.6322184205055237,45,45,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000161,job002,0.6314822435379028,46,46,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000236,job002,0.6295119524002075,47,47,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000192,job002,0.6285690665245056,48,48,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000198,job002,0.6213263869285583,49,49,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000176,job002,0.6209402084350586,50,50,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000168,job002,0.6199180483818054,51,51,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000233,job002,0.6121395826339722,52,52,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000215,job002,0.607991635799408,53,53,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000219,job002,0.607012927532196,54,54,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000175,job002,0.605137825012207,55,55,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000194,job002,0.602606475353241,56,56,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000165,job002,0.6023501753807068,57,57,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000179,job002,0.6016534566879272,58,58,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000171,job002,0.5929936766624451,59,59,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000209,job002,0.5897630453109741,60,60,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000160,job002,0.5847572088241577,61,61,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000173,job002,0.5837935209274292,62,62,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000234,job002,0.5823413133621216,63,63,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000238,job002,0.5800004005432129,64,64,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000170,job002,0.5790926814079285,65,65,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000189,job002,0.578122615814209,66,66,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000197,job002,0.5752139091491699,67,67,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000177,job002,0.5687030553817749,68,68,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000196,job002,0.5648782253265381,69,69,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000226,job002,0.5638866424560547,70,70,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000162,job002,0.560571551322937,71,71,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000221,job002,0.5596936941146851,72,72,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000167,job002,0.5545809268951416,73,73,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000166,job002,0.5523174405097961,74,74,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000228,job002,0.5473175048828125,75,75,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000187,job002,0.5448395609855652,76,76,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000231,job002,0.5423574447631836,77,77,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000183,job002,0.5389701724052429,78,78,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000218,job002,0.5382995009422302,79,79,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000206,job002,0.5287569761276245,80,80,None detected,None detected,0.0,Detected 0 matching skills out of 0 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000284,job003,0.7769694328308105,1,1,"python, sql",fastapi,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000271,job003,0.7734944224357605,2,6,python,"fastapi, sql",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000287,job003,0.7717608213424683,3,2,"fastapi, python, sql",None detected,1.0,Detected 3 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000245,job003,0.7708407640457153,4,7,"python, sql",fastapi,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000292,job003,0.7661240100860596,5,8,python,"fastapi, sql",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000258,job003,0.7620756030082703,6,3,"fastapi, sql",python,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000266,job003,0.7593207359313965,7,9,"fastapi, sql",python,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000293,job003,0.7590860724449158,8,10,"python, sql",fastapi,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000268,job003,0.7568095922470093,9,11,python,"fastapi, sql",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000306,job003,0.7510175704956055,10,12,"fastapi, python",sql,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000265,job003,0.7446211576461792,11,13,None detected,"fastapi, python, sql",0.0,Detected 0 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000276,job003,0.7437098026275635,12,4,python,"fastapi, sql",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000261,job003,0.7401074767112732,13,5,fastapi,"python, sql",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000249,job003,0.7383222579956055,14,14,python,"fastapi, sql",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000305,job003,0.7325035929679871,15,15,fastapi,"python, sql",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000254,job003,0.7323600649833679,16,16,"fastapi, python",sql,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000297,job003,0.7289551496505737,17,17,"fastapi, python",sql,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000301,job003,0.7261675596237183,18,18,fastapi,"python, sql",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000251,job003,0.7257746458053589,19,19,None detected,"fastapi, python, sql",0.0,Detected 0 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000246,job003,0.7247868776321411,20,20,"python, sql",fastapi,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000309,job003,0.7245020866394043,21,21,None detected,"fastapi, python, sql",0.0,Detected 0 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000281,job003,0.7237513661384583,22,22,sql,"fastapi, python",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000298,job003,0.7231743335723877,23,23,python,"fastapi, sql",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000259,job003,0.722974419593811,24,24,"fastapi, python",sql,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000270,job003,0.7200959920883179,25,25,python,"fastapi, sql",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000283,job003,0.7186493873596191,26,26,sql,"fastapi, python",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000312,job003,0.7176973819732666,27,27,sql,"fastapi, python",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000250,job003,0.7144795060157776,28,28,None detected,"fastapi, python, sql",0.0,Detected 0 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000319,job003,0.7111139297485352,29,29,None detected,"fastapi, python, sql",0.0,Detected 0 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000252,job003,0.7106449604034424,30,30,"fastapi, python",sql,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000294,job003,0.7087972164154053,31,31,"python, sql",fastapi,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000253,job003,0.7087645530700684,32,32,"fastapi, sql",python,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000302,job003,0.7072204351425171,33,33,sql,"fastapi, python",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000278,job003,0.7032541036605835,34,34,python,"fastapi, sql",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000280,job003,0.7021323442459106,35,35,fastapi,"python, sql",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000264,job003,0.7017278671264648,36,36,python,"fastapi, sql",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000300,job003,0.7013146877288818,37,37,"python, sql",fastapi,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000289,job003,0.700447678565979,38,38,"python, sql",fastapi,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000299,job003,0.7003992795944214,39,39,"fastapi, sql",python,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000304,job003,0.6994848251342773,40,40,None detected,"fastapi, python, sql",0.0,Detected 0 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000277,job003,0.6993104219436646,41,41,sql,"fastapi, python",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000311,job003,0.6942456960678101,42,42,None detected,"fastapi, python, sql",0.0,Detected 0 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000295,job003,0.6935502886772156,43,43,fastapi,"python, sql",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000307,job003,0.6877875328063965,44,44,sql,"fastapi, python",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000263,job003,0.6843553185462952,45,45,"fastapi, sql",python,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000269,job003,0.6835454106330872,46,46,"fastapi, sql",python,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000286,job003,0.6827112436294556,47,47,None detected,"fastapi, python, sql",0.0,Detected 0 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000242,job003,0.6794546246528625,48,48,None detected,"fastapi, python, sql",0.0,Detected 0 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000241,job003,0.6792563199996948,49,49,"fastapi, sql",python,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000275,job003,0.6784822940826416,50,50,python,"fastapi, sql",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000291,job003,0.6784518361091614,51,51,sql,"fastapi, python",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000257,job003,0.6776726841926575,52,52,python,"fastapi, sql",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000274,job003,0.676825761795044,53,53,None detected,"fastapi, python, sql",0.0,Detected 0 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000256,job003,0.6760885715484619,54,54,sql,"fastapi, python",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000255,job003,0.6760093569755554,55,55,"fastapi, sql",python,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000317,job003,0.6748719215393066,56,56,"fastapi, sql",python,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000272,job003,0.6731103658676147,57,57,"fastapi, python",sql,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000313,job003,0.6730238199234009,58,58,python,"fastapi, sql",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000262,job003,0.6705821752548218,59,59,"fastapi, python",sql,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000318,job003,0.6631657481193542,60,60,"python, sql",fastapi,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000267,job003,0.6601184010505676,61,61,None detected,"fastapi, python, sql",0.0,Detected 0 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000296,job003,0.6580352783203125,62,62,python,"fastapi, sql",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000285,job003,0.6578760743141174,63,63,"fastapi, python, sql",None detected,1.0,Detected 3 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000290,job003,0.655817449092865,64,64,None detected,"fastapi, python, sql",0.0,Detected 0 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000247,job003,0.651413083076477,65,65,fastapi,"python, sql",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000273,job003,0.6498410701751709,66,66,fastapi,"python, sql",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000303,job003,0.6492274403572083,67,67,python,"fastapi, sql",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000260,job003,0.6442933082580566,68,68,sql,"fastapi, python",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000282,job003,0.6423020958900452,69,69,None detected,"fastapi, python, sql",0.0,Detected 0 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000310,job003,0.6422474980354309,70,70,fastapi,"python, sql",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000308,job003,0.6336984634399414,71,71,None detected,"fastapi, python, sql",0.0,Detected 0 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000240,job003,0.6318597793579102,72,72,"fastapi, sql",python,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000248,job003,0.6107311248779297,73,73,None detected,"fastapi, python, sql",0.0,Detected 0 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000244,job003,0.6104822158813477,74,74,None detected,"fastapi, python, sql",0.0,Detected 0 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000288,job003,0.6079986095428467,75,75,python,"fastapi, sql",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000279,job003,0.5941097140312195,76,76,None detected,"fastapi, python, sql",0.0,Detected 0 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000243,job003,0.5771781802177429,77,77,None detected,"fastapi, python, sql",0.0,Detected 0 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000315,job003,0.5762757062911987,78,78,None detected,"fastapi, python, sql",0.0,Detected 0 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000314,job003,0.5586312413215637,79,79,None detected,"fastapi, python, sql",0.0,Detected 0 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000316,job003,0.5262781977653503,80,80,fastapi,"python, sql",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000349,job004,0.7800626754760742,1,6,"nlp, tensorflow",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000344,job004,0.7797233462333679,2,7,nlp,tensorflow,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000390,job004,0.7760850191116333,3,8,tensorflow,nlp,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000334,job004,0.7724856734275818,4,1,nlp,tensorflow,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000351,job004,0.7707176804542542,5,2,"nlp, tensorflow",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000339,job004,0.767759382724762,6,9,tensorflow,nlp,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000360,job004,0.7642870545387268,7,10,"nlp, tensorflow",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000330,job004,0.7639928460121155,8,11,tensorflow,nlp,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000332,job004,0.7614668607711792,9,12,"nlp, tensorflow",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000363,job004,0.760101854801178,10,13,"nlp, tensorflow",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000326,job004,0.7598526477813721,11,14,nlp,tensorflow,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000378,job004,0.7537727355957031,12,15,None detected,"nlp, tensorflow",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000362,job004,0.7533559799194336,13,16,tensorflow,nlp,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000385,job004,0.7495613694190979,14,17,tensorflow,nlp,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000373,job004,0.7488555908203125,15,18,nlp,tensorflow,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000364,job004,0.7466210722923279,16,19,"nlp, tensorflow",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000388,job004,0.7433984279632568,17,20,"nlp, tensorflow",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000376,job004,0.7430049180984497,18,21,nlp,tensorflow,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000393,job004,0.7342124581336975,19,3,"nlp, tensorflow",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000394,job004,0.7248932123184204,20,22,"nlp, tensorflow",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000329,job004,0.7236093878746033,21,23,None detected,"nlp, tensorflow",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000340,job004,0.7235914468765259,22,24,None detected,"nlp, tensorflow",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000352,job004,0.7183809280395508,23,25,None detected,"nlp, tensorflow",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000356,job004,0.7179512977600098,24,26,None detected,"nlp, tensorflow",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000321,job004,0.7174572348594666,25,27,"nlp, tensorflow",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000345,job004,0.7160372734069824,26,4,None detected,"nlp, tensorflow",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000331,job004,0.7147368788719177,27,28,nlp,tensorflow,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000367,job004,0.7137895226478577,28,29,"nlp, tensorflow",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000379,job004,0.7111428380012512,29,5,tensorflow,nlp,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000338,job004,0.7104943990707397,30,30,tensorflow,nlp,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000392,job004,0.7062590718269348,31,31,None detected,"nlp, tensorflow",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000333,job004,0.7044479846954346,32,32,tensorflow,nlp,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000358,job004,0.7039718627929688,33,33,None detected,"nlp, tensorflow",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000395,job004,0.7010713815689087,34,34,nlp,tensorflow,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000380,job004,0.7000861763954163,35,35,nlp,tensorflow,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000328,job004,0.6998451352119446,36,36,None detected,"nlp, tensorflow",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000335,job004,0.6984959840774536,37,37,tensorflow,nlp,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000377,job004,0.6977835893630981,38,38,tensorflow,nlp,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000323,job004,0.694237232208252,39,39,None detected,"nlp, tensorflow",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000341,job004,0.6836991310119629,40,40,None detected,"nlp, tensorflow",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000372,job004,0.6827821731567383,41,41,tensorflow,nlp,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000374,job004,0.6819151639938354,42,42,None detected,"nlp, tensorflow",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000399,job004,0.6723489761352539,43,43,tensorflow,nlp,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000320,job004,0.6707438826560974,44,44,nlp,tensorflow,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000355,job004,0.6705210208892822,45,45,"nlp, tensorflow",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000353,job004,0.6703643798828125,46,46,"nlp, tensorflow",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000387,job004,0.6701076030731201,47,47,"nlp, tensorflow",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000391,job004,0.666813850402832,48,48,None detected,"nlp, tensorflow",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000350,job004,0.6661278009414673,49,49,nlp,tensorflow,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000327,job004,0.6629735231399536,50,50,None detected,"nlp, tensorflow",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000375,job004,0.6619358062744141,51,51,tensorflow,nlp,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000361,job004,0.6565843820571899,52,52,None detected,"nlp, tensorflow",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000370,job004,0.6565772294998169,53,53,nlp,tensorflow,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000398,job004,0.6525813341140747,54,54,tensorflow,nlp,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000386,job004,0.6513360142707825,55,55,None detected,"nlp, tensorflow",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000347,job004,0.6481448411941528,56,56,nlp,tensorflow,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000365,job004,0.6473227143287659,57,57,None detected,"nlp, tensorflow",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000354,job004,0.644683837890625,58,58,None detected,"nlp, tensorflow",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000384,job004,0.6435518264770508,59,59,None detected,"nlp, tensorflow",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000369,job004,0.6419222354888916,60,60,"nlp, tensorflow",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000397,job004,0.6411885023117065,61,61,"nlp, tensorflow",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000343,job004,0.637541651725769,62,62,nlp,tensorflow,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000368,job004,0.636603593826294,63,63,None detected,"nlp, tensorflow",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000337,job004,0.6352064609527588,64,64,None detected,"nlp, tensorflow",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000359,job004,0.6334559917449951,65,65,None detected,"nlp, tensorflow",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000357,job004,0.6313678622245789,66,66,nlp,tensorflow,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000325,job004,0.631242573261261,67,67,nlp,tensorflow,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000324,job004,0.6304840445518494,68,68,None detected,"nlp, tensorflow",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000336,job004,0.6268738508224487,69,69,None detected,"nlp, tensorflow",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000342,job004,0.626511812210083,70,70,None detected,"nlp, tensorflow",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000389,job004,0.6256855726242065,71,71,tensorflow,nlp,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000396,job004,0.6247415542602539,72,72,None detected,"nlp, tensorflow",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000348,job004,0.6126035451889038,73,73,None detected,"nlp, tensorflow",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000383,job004,0.6108062863349915,74,74,None detected,"nlp, tensorflow",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000346,job004,0.6070117950439453,75,75,None detected,"nlp, tensorflow",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000382,job004,0.6064401865005493,76,76,"nlp, tensorflow",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000366,job004,0.5980249643325806,77,77,None detected,"nlp, tensorflow",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000371,job004,0.5923671722412109,78,78,tensorflow,nlp,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000381,job004,0.5830501317977905,79,79,None detected,"nlp, tensorflow",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000322,job004,0.5822111964225769,80,80,tensorflow,nlp,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000404,job005,0.7931845188140869,1,6,tensorflow,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000458,job005,0.7830103635787964,2,7,tensorflow,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000463,job005,0.7706064581871033,3,1,tensorflow,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000407,job005,0.7671505212783813,4,8,tensorflow,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000425,job005,0.7653372287750244,5,2,tensorflow,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000414,job005,0.7630733251571655,6,9,tensorflow,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000439,job005,0.7626688480377197,7,10,tensorflow,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000477,job005,0.7586767077445984,8,11,tensorflow,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000451,job005,0.7526369094848633,9,12,None detected,tensorflow,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000446,job005,0.7513598203659058,10,13,tensorflow,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000464,job005,0.7493627667427063,11,3,None detected,tensorflow,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000445,job005,0.7460355758666992,12,14,tensorflow,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000462,job005,0.7445605397224426,13,15,None detected,tensorflow,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000455,job005,0.7441555261611938,14,4,None detected,tensorflow,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000420,job005,0.7425466775894165,15,16,None detected,tensorflow,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000442,job005,0.739326536655426,16,17,tensorflow,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000406,job005,0.7377456426620483,17,18,None detected,tensorflow,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000438,job005,0.732779324054718,18,19,tensorflow,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000465,job005,0.7307040691375732,19,5,None detected,tensorflow,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000471,job005,0.728298544883728,20,20,tensorflow,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000474,job005,0.7281879186630249,21,21,None detected,tensorflow,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000405,job005,0.7217279672622681,22,22,None detected,tensorflow,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000424,job005,0.7202305197715759,23,23,None detected,tensorflow,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000447,job005,0.7201326489448547,24,24,None detected,tensorflow,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000436,job005,0.7167060375213623,25,25,None detected,tensorflow,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000454,job005,0.7161636352539062,26,26,tensorflow,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000435,job005,0.712841272354126,27,27,tensorflow,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000400,job005,0.7102110385894775,28,28,None detected,tensorflow,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000428,job005,0.7093003392219543,29,29,tensorflow,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000473,job005,0.7052251100540161,30,30,tensorflow,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000453,job005,0.7037503719329834,31,31,tensorflow,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000413,job005,0.6982951760292053,32,32,None detected,tensorflow,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000460,job005,0.6949078440666199,33,33,None detected,tensorflow,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000415,job005,0.6876651048660278,34,34,None detected,tensorflow,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000450,job005,0.6859115362167358,35,35,tensorflow,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000467,job005,0.6836429238319397,36,36,tensorflow,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000470,job005,0.6819125413894653,37,37,tensorflow,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000472,job005,0.6815026998519897,38,38,None detected,tensorflow,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000452,job005,0.6806942224502563,39,39,None detected,tensorflow,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000403,job005,0.6806586980819702,40,40,tensorflow,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000422,job005,0.6787859201431274,41,41,tensorflow,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000456,job005,0.6777402758598328,42,42,None detected,tensorflow,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000409,job005,0.6708638668060303,43,43,tensorflow,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000421,job005,0.6700563430786133,44,44,None detected,tensorflow,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000411,job005,0.6689252257347107,45,45,tensorflow,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000459,job005,0.6587858200073242,46,46,None detected,tensorflow,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000437,job005,0.6573340892791748,47,47,tensorflow,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000410,job005,0.6543749570846558,48,48,tensorflow,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000402,job005,0.6519457697868347,49,49,None detected,tensorflow,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000417,job005,0.6468028426170349,50,50,None detected,tensorflow,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000418,job005,0.64382004737854,51,51,None detected,tensorflow,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000408,job005,0.6437594890594482,52,52,None detected,tensorflow,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000476,job005,0.6386611461639404,53,53,tensorflow,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000443,job005,0.6375894546508789,54,54,None detected,tensorflow,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000466,job005,0.6345747709274292,55,55,None detected,tensorflow,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000416,job005,0.6345493793487549,56,56,None detected,tensorflow,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000430,job005,0.6249146461486816,57,57,None detected,tensorflow,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000412,job005,0.6246302723884583,58,58,None detected,tensorflow,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000427,job005,0.6239482164382935,59,59,tensorflow,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000475,job005,0.6176100969314575,60,60,tensorflow,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000469,job005,0.6141108274459839,61,61,tensorflow,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000434,job005,0.6140449047088623,62,62,None detected,tensorflow,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000457,job005,0.6108563542366028,63,63,tensorflow,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000423,job005,0.6057433485984802,64,64,tensorflow,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000429,job005,0.60418701171875,65,65,None detected,tensorflow,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000432,job005,0.6015454530715942,66,66,None detected,tensorflow,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000426,job005,0.601333737373352,67,67,None detected,tensorflow,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000444,job005,0.5925161838531494,68,68,None detected,tensorflow,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000449,job005,0.5874066352844238,69,69,None detected,tensorflow,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000448,job005,0.585940957069397,70,70,None detected,tensorflow,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000431,job005,0.5759207010269165,71,71,None detected,tensorflow,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000433,job005,0.5733970999717712,72,72,tensorflow,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000468,job005,0.561730682849884,73,73,tensorflow,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000401,job005,0.5557354688644409,74,74,None detected,tensorflow,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000441,job005,0.554415225982666,75,75,None detected,tensorflow,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000479,job005,0.5352141857147217,76,76,None detected,tensorflow,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000461,job005,0.529874324798584,77,77,None detected,tensorflow,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000478,job005,0.526232123374939,78,78,None detected,tensorflow,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000440,job005,0.49927961826324463,79,79,None detected,tensorflow,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000419,job005,0.42951416969299316,80,80,None detected,tensorflow,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000488,job006,0.7940287590026855,1,6,"android, react",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000530,job006,0.7937628030776978,2,7,react,android,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000517,job006,0.7868220806121826,3,1,None detected,"android, react",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000480,job006,0.7754868268966675,4,8,android,react,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000526,job006,0.7749408483505249,5,9,None detected,"android, react",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000539,job006,0.7714153528213501,6,10,android,react,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000546,job006,0.7711178064346313,7,11,android,react,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000538,job006,0.7699077129364014,8,2,react,android,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000492,job006,0.7686144113540649,9,3,None detected,"android, react",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000509,job006,0.768258810043335,10,4,react,android,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000533,job006,0.7668335437774658,11,12,android,react,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000498,job006,0.7610228657722473,12,5,react,android,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000521,job006,0.7591150999069214,13,13,android,react,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000505,job006,0.7546041011810303,14,14,android,react,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000532,job006,0.7493452429771423,15,15,"android, react",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000551,job006,0.7488797903060913,16,16,android,react,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000525,job006,0.7485643625259399,17,17,react,android,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000514,job006,0.7474018335342407,18,18,react,android,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000493,job006,0.7458546757698059,19,19,"android, react",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000508,job006,0.7457568645477295,20,20,react,android,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000542,job006,0.7456096410751343,21,21,None detected,"android, react",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000500,job006,0.743851363658905,22,22,react,android,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000483,job006,0.7418649792671204,23,23,android,react,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000518,job006,0.7417508363723755,24,24,android,react,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000537,job006,0.7413614392280579,25,25,android,react,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000536,job006,0.7403238415718079,26,26,"android, react",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000524,job006,0.7371821403503418,27,27,react,android,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000557,job006,0.7365200519561768,28,28,android,react,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000497,job006,0.735935389995575,29,29,"android, react",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000487,job006,0.7356525659561157,30,30,None detected,"android, react",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000535,job006,0.7339633107185364,31,31,"android, react",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000547,job006,0.7327905893325806,32,32,"android, react",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000484,job006,0.7312692403793335,33,33,android,react,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000528,job006,0.729505181312561,34,34,android,react,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000499,job006,0.7289243936538696,35,35,android,react,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000494,job006,0.7289065718650818,36,36,android,react,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000555,job006,0.7286816835403442,37,37,react,android,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000548,job006,0.7283706665039062,38,38,None detected,"android, react",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000519,job006,0.7276058197021484,39,39,android,react,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000506,job006,0.7253459692001343,40,40,"android, react",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000504,job006,0.7234420776367188,41,41,None detected,"android, react",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000556,job006,0.7204766273498535,42,42,"android, react",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000482,job006,0.7189661264419556,43,43,None detected,"android, react",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000495,job006,0.7181031107902527,44,44,react,android,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000522,job006,0.7174673080444336,45,45,"android, react",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000481,job006,0.7173083424568176,46,46,"android, react",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000540,job006,0.7171218395233154,47,47,react,android,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000527,job006,0.7157635688781738,48,48,None detected,"android, react",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000550,job006,0.7142380475997925,49,49,android,react,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000544,job006,0.7126297950744629,50,50,android,react,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000486,job006,0.7116713523864746,51,51,android,react,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000531,job006,0.7080188989639282,52,52,android,react,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000510,job006,0.7039066553115845,53,53,react,android,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000529,job006,0.7027039527893066,54,54,react,android,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000490,job006,0.7025097608566284,55,55,android,react,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000485,job006,0.7012926340103149,56,56,android,react,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000511,job006,0.7006188631057739,57,57,android,react,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000512,job006,0.6943895220756531,58,58,"android, react",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000545,job006,0.6926945447921753,59,59,None detected,"android, react",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000502,job006,0.6918995380401611,60,60,"android, react",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000552,job006,0.6890095472335815,61,61,None detected,"android, react",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000523,job006,0.6790008544921875,62,62,"android, react",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000513,job006,0.6761206388473511,63,63,react,android,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000520,job006,0.6753520965576172,64,64,"android, react",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000503,job006,0.6741673946380615,65,65,None detected,"android, react",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000534,job006,0.6717315912246704,66,66,None detected,"android, react",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000501,job006,0.67074054479599,67,67,android,react,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000549,job006,0.6650122404098511,68,68,None detected,"android, react",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000543,job006,0.6627719402313232,69,69,None detected,"android, react",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000553,job006,0.6587866544723511,70,70,android,react,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000491,job006,0.6544097661972046,71,71,react,android,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000558,job006,0.6509985327720642,72,72,"android, react",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000516,job006,0.6495513319969177,73,73,android,react,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000507,job006,0.6485089659690857,74,74,react,android,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000554,job006,0.6452430486679077,75,75,None detected,"android, react",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000559,job006,0.6340595483779907,76,76,"android, react",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000496,job006,0.6322516202926636,77,77,None detected,"android, react",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000489,job006,0.6175945401191711,78,78,None detected,"android, react",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000515,job006,0.5881519913673401,79,79,android,react,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000541,job006,0.5848511457443237,80,80,None detected,"android, react",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000583,job007,0.8020126819610596,1,6,react,swift,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000635,job007,0.8000348210334778,2,7,"react, swift",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000633,job007,0.7926086187362671,3,8,"react, swift",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000580,job007,0.7903064489364624,4,1,"react, swift",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000568,job007,0.7785673141479492,5,2,None detected,"react, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000627,job007,0.7767964005470276,6,3,react,swift,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000639,job007,0.7762926816940308,7,4,"react, swift",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000637,job007,0.7759148478507996,8,5,react,swift,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000617,job007,0.7717012763023376,9,11,react,swift,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000594,job007,0.7707479596138,10,9,swift,react,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000592,job007,0.7635282278060913,11,12,react,swift,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000620,job007,0.7615856528282166,12,13,react,swift,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000602,job007,0.7608681917190552,13,10,react,swift,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000615,job007,0.7559285163879395,14,14,None detected,"react, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000623,job007,0.7552595138549805,15,15,"react, swift",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000565,job007,0.7521222829818726,16,16,swift,react,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000560,job007,0.7511622905731201,17,17,swift,react,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000564,job007,0.7497431039810181,18,18,react,swift,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000567,job007,0.7483606338500977,19,19,None detected,"react, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000598,job007,0.7457237243652344,20,20,react,swift,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000612,job007,0.7453821897506714,21,21,swift,react,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000624,job007,0.7357543706893921,22,22,None detected,"react, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000609,job007,0.7355807423591614,23,23,"react, swift",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000634,job007,0.7322962880134583,24,24,swift,react,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000619,job007,0.7321484088897705,25,25,"react, swift",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000590,job007,0.7313016653060913,26,26,swift,react,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000601,job007,0.728547990322113,27,27,react,swift,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000626,job007,0.7281310558319092,28,28,None detected,"react, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000584,job007,0.7276360392570496,29,29,swift,react,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000628,job007,0.72581946849823,30,30,"react, swift",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000618,job007,0.7190958261489868,31,31,"react, swift",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000621,job007,0.7160941362380981,32,32,swift,react,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000576,job007,0.712963879108429,33,33,swift,react,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000605,job007,0.7113415002822876,34,34,swift,react,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000622,job007,0.7110062837600708,35,35,None detected,"react, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000587,job007,0.7092815637588501,36,36,react,swift,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000636,job007,0.7062240839004517,37,37,react,swift,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000616,job007,0.7051737904548645,38,38,react,swift,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000585,job007,0.7047556042671204,39,39,None detected,"react, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000586,job007,0.7037438154220581,40,40,react,swift,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000629,job007,0.7011466026306152,41,41,swift,react,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000570,job007,0.7002606987953186,42,42,swift,react,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000630,job007,0.698632001876831,43,43,"react, swift",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000613,job007,0.6966047883033752,44,44,"react, swift",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000582,job007,0.6950930953025818,45,45,None detected,"react, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000577,job007,0.6949652433395386,46,46,swift,react,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000591,job007,0.6893932819366455,47,47,None detected,"react, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000563,job007,0.6890730857849121,48,48,"react, swift",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000614,job007,0.6864132285118103,49,49,react,swift,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000596,job007,0.683260440826416,50,50,"react, swift",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000561,job007,0.6826611161231995,51,51,None detected,"react, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000574,job007,0.6816583871841431,52,52,swift,react,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000638,job007,0.6760300397872925,53,53,None detected,"react, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000593,job007,0.6738819479942322,54,54,react,swift,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000588,job007,0.6736499071121216,55,55,swift,react,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000569,job007,0.6735454797744751,56,56,None detected,"react, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000599,job007,0.6712825298309326,57,57,None detected,"react, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000578,job007,0.6643589735031128,58,58,swift,react,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000589,job007,0.662504255771637,59,59,None detected,"react, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000606,job007,0.6585732698440552,60,60,None detected,"react, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000608,job007,0.6573244333267212,61,61,None detected,"react, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000575,job007,0.6540354490280151,62,62,"react, swift",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000611,job007,0.6528162360191345,63,63,None detected,"react, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000631,job007,0.6507829427719116,64,64,None detected,"react, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000610,job007,0.6488593220710754,65,65,swift,react,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000603,job007,0.6443625688552856,66,66,None detected,"react, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000572,job007,0.6405749320983887,67,67,swift,react,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000625,job007,0.6371133327484131,68,68,react,swift,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000607,job007,0.6330486536026001,69,69,None detected,"react, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000562,job007,0.6283525228500366,70,70,"react, swift",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000581,job007,0.6253808736801147,71,71,None detected,"react, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000600,job007,0.6221857070922852,72,72,None detected,"react, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000579,job007,0.6068264842033386,73,73,react,swift,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000632,job007,0.6049100160598755,74,74,None detected,"react, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000571,job007,0.5965739488601685,75,75,None detected,"react, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000597,job007,0.5893808603286743,76,76,None detected,"react, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000595,job007,0.5757904648780823,77,77,None detected,"react, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000604,job007,0.5527196526527405,78,78,None detected,"react, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000573,job007,0.5143312215805054,79,79,None detected,"react, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000566,job007,0.47979211807250977,80,80,None detected,"react, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000704,job008,0.8067684173583984,1,1,"android, kotlin, react",None detected,1.0,Detected 3 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000691,job008,0.8029040694236755,2,6,"kotlin, react",android,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000681,job008,0.7977766394615173,3,2,android,"kotlin, react",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000696,job008,0.7925274968147278,4,7,"android, kotlin, react",None detected,1.0,Detected 3 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000716,job008,0.7897622585296631,5,3,android,"kotlin, react",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000669,job008,0.7803760170936584,6,8,"kotlin, react",android,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000695,job008,0.7786515355110168,7,4,react,"android, kotlin",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000666,job008,0.7736222147941589,8,5,"kotlin, react",android,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000672,job008,0.7715844511985779,9,11,"android, kotlin, react",None detected,1.0,Detected 3 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000656,job008,0.7707332968711853,10,9,None detected,"android, kotlin, react",0.0,Detected 0 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000707,job008,0.7706735134124756,11,12,"android, react",kotlin,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000688,job008,0.7694661617279053,12,13,"android, react",kotlin,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000653,job008,0.7691543102264404,13,10,"kotlin, react",android,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000685,job008,0.7670421600341797,14,14,"kotlin, react",android,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000663,job008,0.7641358375549316,15,15,"kotlin, react",android,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000680,job008,0.7639011144638062,16,16,"android, react",kotlin,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000694,job008,0.7612351179122925,17,17,"android, kotlin, react",None detected,1.0,Detected 3 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000671,job008,0.7595736980438232,18,18,android,"kotlin, react",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000689,job008,0.7565808296203613,19,19,None detected,"android, kotlin, react",0.0,Detected 0 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000712,job008,0.7563714981079102,20,20,"android, react",kotlin,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000646,job008,0.7546319365501404,21,21,android,"kotlin, react",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000660,job008,0.7525941133499146,22,22,"android, kotlin, react",None detected,1.0,Detected 3 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000658,job008,0.7523291707038879,23,23,"android, react",kotlin,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000682,job008,0.7512984275817871,24,24,None detected,"android, kotlin, react",0.0,Detected 0 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000644,job008,0.7467777729034424,25,25,react,"android, kotlin",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000708,job008,0.7443781495094299,26,26,"android, react",kotlin,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000664,job008,0.7409988641738892,27,27,react,"android, kotlin",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000654,job008,0.7402010560035706,28,28,"kotlin, react",android,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000697,job008,0.7399612665176392,29,29,"android, kotlin, react",None detected,1.0,Detected 3 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000700,job008,0.7373061180114746,30,30,"android, kotlin",react,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000715,job008,0.7368302345275879,31,31,"android, kotlin, react",None detected,1.0,Detected 3 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000641,job008,0.7348874807357788,32,32,"android, react",kotlin,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000719,job008,0.734413743019104,33,33,react,"android, kotlin",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000645,job008,0.7305108904838562,34,34,None detected,"android, kotlin, react",0.0,Detected 0 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000687,job008,0.7299779653549194,35,35,react,"android, kotlin",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000693,job008,0.7285359501838684,36,36,"kotlin, react",android,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000673,job008,0.7283172607421875,37,37,android,"kotlin, react",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000661,job008,0.7252983450889587,38,38,android,"kotlin, react",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000683,job008,0.7234888076782227,39,39,None detected,"android, kotlin, react",0.0,Detected 0 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000649,job008,0.7233283519744873,40,40,kotlin,"android, react",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000642,job008,0.7226595878601074,41,41,"android, react",kotlin,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000662,job008,0.7226332426071167,42,42,android,"kotlin, react",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000650,job008,0.722511887550354,43,43,None detected,"android, kotlin, react",0.0,Detected 0 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000684,job008,0.7201656103134155,44,44,"android, react",kotlin,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000690,job008,0.7198893427848816,45,45,react,"android, kotlin",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000670,job008,0.7192701101303101,46,46,react,"android, kotlin",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000698,job008,0.7188491821289062,47,47,"android, kotlin",react,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000674,job008,0.7168262600898743,48,48,"android, kotlin, react",None detected,1.0,Detected 3 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000710,job008,0.7116576433181763,49,49,"android, kotlin",react,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000643,job008,0.7103258371353149,50,50,"android, kotlin, react",None detected,1.0,Detected 3 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000711,job008,0.7101790904998779,51,51,react,"android, kotlin",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000686,job008,0.7058177590370178,52,52,"kotlin, react",android,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000677,job008,0.7046889066696167,53,53,kotlin,"android, react",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000651,job008,0.7042522430419922,54,54,"android, kotlin",react,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000652,job008,0.6953418254852295,55,55,"kotlin, react",android,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000679,job008,0.6948157548904419,56,56,"android, kotlin",react,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000699,job008,0.6929500102996826,57,57,"kotlin, react",android,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000706,job008,0.6904512643814087,58,58,"android, react",kotlin,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000713,job008,0.6902014017105103,59,59,react,"android, kotlin",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000648,job008,0.6865852475166321,60,60,None detected,"android, kotlin, react",0.0,Detected 0 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000714,job008,0.6849508881568909,61,61,react,"android, kotlin",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000703,job008,0.6848098039627075,62,62,"android, react",kotlin,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000647,job008,0.6748019456863403,63,63,android,"kotlin, react",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000692,job008,0.6732844114303589,64,64,"android, react",kotlin,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000678,job008,0.6683789491653442,65,65,None detected,"android, kotlin, react",0.0,Detected 0 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000709,job008,0.656941831111908,66,66,"android, kotlin, react",None detected,1.0,Detected 3 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000702,job008,0.6488045454025269,67,67,"android, kotlin",react,0.6667,Detected 2 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 66.7%.
+C000705,job008,0.6464787125587463,68,68,None detected,"android, kotlin, react",0.0,Detected 0 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000718,job008,0.6424689888954163,69,69,kotlin,"android, react",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000675,job008,0.6262294054031372,70,70,android,"kotlin, react",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000655,job008,0.6244435906410217,71,71,kotlin,"android, react",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000640,job008,0.6238836646080017,72,72,None detected,"android, kotlin, react",0.0,Detected 0 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000701,job008,0.6121055483818054,73,73,kotlin,"android, react",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000665,job008,0.6095830202102661,74,74,None detected,"android, kotlin, react",0.0,Detected 0 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000667,job008,0.6058064103126526,75,75,kotlin,"android, react",0.3333,Detected 1 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 33.3%.
+C000659,job008,0.5916070938110352,76,76,None detected,"android, kotlin, react",0.0,Detected 0 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000717,job008,0.5571907758712769,77,77,None detected,"android, kotlin, react",0.0,Detected 0 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000657,job008,0.5367296934127808,78,78,None detected,"android, kotlin, react",0.0,Detected 0 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000676,job008,0.513003945350647,79,79,None detected,"android, kotlin, react",0.0,Detected 0 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000668,job008,0.4771006405353546,80,80,None detected,"android, kotlin, react",0.0,Detected 0 matching skills out of 3 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000720,job009,0.8063737154006958,1,1,python,sql,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000798,job009,0.8005462288856506,2,6,python,sql,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000778,job009,0.7676181197166443,3,2,"python, sql",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000758,job009,0.7662484645843506,4,7,"python, sql",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000761,job009,0.7659303545951843,5,3,python,sql,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000734,job009,0.7609485983848572,6,8,"python, sql",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000773,job009,0.7541901469230652,7,9,None detected,"python, sql",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000759,job009,0.7515478730201721,8,10,python,sql,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000757,job009,0.7476507425308228,9,4,sql,python,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000782,job009,0.7440819144248962,10,5,sql,python,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000786,job009,0.7436654567718506,11,11,None detected,"python, sql",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000793,job009,0.7417937517166138,12,12,python,sql,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000762,job009,0.7408764362335205,13,13,python,sql,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000729,job009,0.7387202978134155,14,14,"python, sql",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000794,job009,0.737167477607727,15,15,None detected,"python, sql",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000755,job009,0.736030101776123,16,16,python,sql,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000791,job009,0.7279437780380249,17,17,None detected,"python, sql",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000724,job009,0.7195945978164673,18,18,"python, sql",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000747,job009,0.7162883281707764,19,19,None detected,"python, sql",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000799,job009,0.7136597633361816,20,20,python,sql,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000775,job009,0.713373064994812,21,21,"python, sql",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000726,job009,0.7072252035140991,22,22,sql,python,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000788,job009,0.6954118013381958,23,23,None detected,"python, sql",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000739,job009,0.6908896565437317,24,24,python,sql,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000733,job009,0.6907873749732971,25,25,"python, sql",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000766,job009,0.6892910599708557,26,26,"python, sql",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000772,job009,0.6883777379989624,27,27,python,sql,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000789,job009,0.6876236200332642,28,28,sql,python,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000797,job009,0.6865649819374084,29,29,None detected,"python, sql",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000754,job009,0.6850789785385132,30,30,None detected,"python, sql",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000722,job009,0.6784763932228088,31,31,sql,python,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000787,job009,0.6781930327415466,32,32,python,sql,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000783,job009,0.6776343584060669,33,33,None detected,"python, sql",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000743,job009,0.6733578443527222,34,34,None detected,"python, sql",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000721,job009,0.6723381876945496,35,35,python,sql,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000725,job009,0.6709416508674622,36,36,python,sql,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000727,job009,0.6686559319496155,37,37,None detected,"python, sql",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000751,job009,0.6679807901382446,38,38,"python, sql",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000768,job009,0.6647974848747253,39,39,"python, sql",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000723,job009,0.6617902517318726,40,40,"python, sql",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000749,job009,0.6577472686767578,41,41,python,sql,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000771,job009,0.654315173625946,42,42,"python, sql",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000777,job009,0.6498324871063232,43,43,None detected,"python, sql",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000742,job009,0.6487987041473389,44,44,sql,python,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000774,job009,0.6477940082550049,45,45,sql,python,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000781,job009,0.6467390060424805,46,46,sql,python,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000767,job009,0.6439338326454163,47,47,None detected,"python, sql",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000785,job009,0.6427533030509949,48,48,"python, sql",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000784,job009,0.6394487619400024,49,49,None detected,"python, sql",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000796,job009,0.6382368803024292,50,50,None detected,"python, sql",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000737,job009,0.6359999775886536,51,51,python,sql,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000752,job009,0.635993480682373,52,52,python,sql,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000728,job009,0.629629373550415,53,53,"python, sql",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000744,job009,0.6291851997375488,54,54,None detected,"python, sql",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000741,job009,0.6242119073867798,55,55,None detected,"python, sql",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000776,job009,0.611351728439331,56,56,"python, sql",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000738,job009,0.6079295873641968,57,57,python,sql,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000735,job009,0.6075187921524048,58,58,None detected,"python, sql",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000792,job009,0.6010861396789551,59,59,None detected,"python, sql",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000779,job009,0.6010444164276123,60,60,sql,python,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000748,job009,0.6008754968643188,61,61,"python, sql",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000736,job009,0.6003896594047546,62,62,"python, sql",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000763,job009,0.5970585346221924,63,63,None detected,"python, sql",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000740,job009,0.5925043225288391,64,64,python,sql,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000764,job009,0.59220951795578,65,65,python,sql,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000760,job009,0.5898489952087402,66,66,sql,python,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000750,job009,0.5886477828025818,67,67,python,sql,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000745,job009,0.5859277844429016,68,68,"python, sql",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000769,job009,0.5790477991104126,69,69,None detected,"python, sql",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000732,job009,0.5777431130409241,70,70,None detected,"python, sql",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000770,job009,0.5754570960998535,71,71,None detected,"python, sql",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000730,job009,0.5727431774139404,72,72,sql,python,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000756,job009,0.5692479014396667,73,73,None detected,"python, sql",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000746,job009,0.5684844255447388,74,74,None detected,"python, sql",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000795,job009,0.5639997720718384,75,75,None detected,"python, sql",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000780,job009,0.5487444400787354,76,76,None detected,"python, sql",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000765,job009,0.5395420789718628,77,77,"python, sql",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000731,job009,0.5267995595932007,78,78,None detected,"python, sql",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000753,job009,0.5236237645149231,79,79,None detected,"python, sql",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000790,job009,0.5123187899589539,80,80,sql,python,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000835,job010,0.8176329135894775,1,6,None detected,css,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000869,job010,0.8010333776473999,2,7,None detected,css,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000831,job010,0.7906585931777954,3,1,css,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000875,job010,0.7844496965408325,4,2,css,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000810,job010,0.7782400846481323,5,8,None detected,css,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000837,job010,0.7724683880805969,6,3,None detected,css,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000820,job010,0.7681506276130676,7,9,None detected,css,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000806,job010,0.7664244174957275,8,10,None detected,css,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000868,job010,0.7633712887763977,9,11,css,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000819,job010,0.761972188949585,10,12,css,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000842,job010,0.7602342963218689,11,4,None detected,css,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000813,job010,0.7559391260147095,12,13,None detected,css,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000829,job010,0.7554819583892822,13,5,css,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000853,job010,0.754915714263916,14,14,None detected,css,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000867,job010,0.7523771524429321,15,15,None detected,css,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000841,job010,0.7521198987960815,16,16,None detected,css,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000848,job010,0.7521073222160339,17,17,css,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000822,job010,0.7492638826370239,18,18,css,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000851,job010,0.7405030131340027,19,19,css,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000832,job010,0.7399105429649353,20,20,css,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000860,job010,0.7390034794807434,21,21,css,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000876,job010,0.737382173538208,22,22,None detected,css,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000877,job010,0.7361515760421753,23,23,css,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000862,job010,0.7360745668411255,24,24,css,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000874,job010,0.728600025177002,25,25,None detected,css,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000849,job010,0.723137617111206,26,26,None detected,css,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000830,job010,0.7189569473266602,27,27,css,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000856,job010,0.7177847027778625,28,28,css,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000859,job010,0.7155625224113464,29,29,None detected,css,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000824,job010,0.7147350311279297,30,30,None detected,css,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000811,job010,0.7138547897338867,31,31,css,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000840,job010,0.7118390202522278,32,32,css,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000828,job010,0.7033097743988037,33,33,css,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000827,job010,0.6864925622940063,34,34,None detected,css,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000865,job010,0.6854543089866638,35,35,css,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000845,job010,0.6847826242446899,36,36,css,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000850,job010,0.6845015287399292,37,37,None detected,css,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000847,job010,0.6838763356208801,38,38,None detected,css,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000871,job010,0.6824522018432617,39,39,css,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000802,job010,0.6765560507774353,40,40,css,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000805,job010,0.6754724979400635,41,41,None detected,css,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000817,job010,0.6746468544006348,42,42,None detected,css,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000825,job010,0.6729568243026733,43,43,None detected,css,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000816,job010,0.6641018986701965,44,44,css,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000857,job010,0.6616122126579285,45,45,None detected,css,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000834,job010,0.6614726185798645,46,46,None detected,css,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000854,job010,0.6606215238571167,47,47,None detected,css,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000812,job010,0.6585239171981812,48,48,None detected,css,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000872,job010,0.6577821969985962,49,49,css,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000836,job010,0.6575080752372742,50,50,css,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000864,job010,0.6561423540115356,51,51,css,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000804,job010,0.6490110754966736,52,52,None detected,css,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000846,job010,0.6489601135253906,53,53,css,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000801,job010,0.6486105918884277,54,54,None detected,css,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000807,job010,0.6480468511581421,55,55,None detected,css,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000870,job010,0.6470975279808044,56,56,None detected,css,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000844,job010,0.6447006464004517,57,57,css,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000878,job010,0.6407544612884521,58,58,None detected,css,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000833,job010,0.6402726173400879,59,59,css,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000839,job010,0.6398891806602478,60,60,None detected,css,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000838,job010,0.6379212141036987,61,61,None detected,css,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000866,job010,0.6315397024154663,62,62,css,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000861,job010,0.6282328367233276,63,63,None detected,css,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000803,job010,0.626210629940033,64,64,None detected,css,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000815,job010,0.6260271072387695,65,65,css,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000818,job010,0.6212460994720459,66,66,None detected,css,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000809,job010,0.620811402797699,67,67,None detected,css,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000863,job010,0.61054527759552,68,68,css,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000808,job010,0.6009224653244019,69,69,css,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000843,job010,0.5971442461013794,70,70,None detected,css,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000858,job010,0.5945524573326111,71,71,css,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000814,job010,0.5896400213241577,72,72,None detected,css,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000823,job010,0.5849138498306274,73,73,None detected,css,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000800,job010,0.5831305980682373,74,74,css,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000855,job010,0.5741254091262817,75,75,None detected,css,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000873,job010,0.5737449526786804,76,76,css,None detected,1.0,Detected 1 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000879,job010,0.5724002122879028,77,77,None detected,css,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000821,job010,0.5520105361938477,78,78,None detected,css,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000826,job010,0.5387383103370667,79,79,None detected,css,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000852,job010,0.4998076558113098,80,80,None detected,css,0.0,Detected 0 matching skills out of 1 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000924,job011,0.8010558485984802,1,1,"kotlin, swift",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000921,job011,0.8005542755126953,2,6,"kotlin, swift",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000934,job011,0.7988418340682983,3,2,swift,kotlin,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000895,job011,0.7979704141616821,4,7,kotlin,swift,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000944,job011,0.7969433069229126,5,3,None detected,"kotlin, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000889,job011,0.7887951135635376,6,8,swift,kotlin,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000959,job011,0.7873623371124268,7,4,"kotlin, swift",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000902,job011,0.7857745885848999,8,9,swift,kotlin,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000882,job011,0.7820929288864136,9,10,"kotlin, swift",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000941,job011,0.7811175584793091,10,5,"kotlin, swift",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000937,job011,0.7774125933647156,11,11,None detected,"kotlin, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000927,job011,0.7732221484184265,12,12,None detected,"kotlin, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000947,job011,0.7721827030181885,13,13,"kotlin, swift",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000936,job011,0.7719465494155884,14,14,swift,kotlin,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000907,job011,0.7707235813140869,15,15,"kotlin, swift",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000906,job011,0.7635512351989746,16,16,None detected,"kotlin, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000890,job011,0.7622028589248657,17,17,"kotlin, swift",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000911,job011,0.7598921060562134,18,18,swift,kotlin,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000935,job011,0.7597255706787109,19,19,None detected,"kotlin, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000958,job011,0.7593755722045898,20,20,swift,kotlin,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000912,job011,0.758693277835846,21,21,swift,kotlin,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000938,job011,0.7578542828559875,22,22,"kotlin, swift",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000956,job011,0.7525849938392639,23,23,None detected,"kotlin, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000930,job011,0.7518478631973267,24,24,None detected,"kotlin, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000932,job011,0.7508602142333984,25,25,kotlin,swift,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000898,job011,0.7447588443756104,26,26,swift,kotlin,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000891,job011,0.7421534657478333,27,27,kotlin,swift,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000943,job011,0.7416781187057495,28,28,kotlin,swift,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000897,job011,0.7406330108642578,29,29,None detected,"kotlin, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000914,job011,0.7394814491271973,30,30,None detected,"kotlin, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000920,job011,0.7390621900558472,31,31,swift,kotlin,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000957,job011,0.7389473915100098,32,32,swift,kotlin,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000900,job011,0.7374164462089539,33,33,None detected,"kotlin, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000950,job011,0.7371950745582581,34,34,None detected,"kotlin, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000915,job011,0.7361482381820679,35,35,"kotlin, swift",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000923,job011,0.7353219985961914,36,36,kotlin,swift,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000884,job011,0.7320016622543335,37,37,None detected,"kotlin, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000880,job011,0.7285841703414917,38,38,kotlin,swift,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000903,job011,0.7285295724868774,39,39,swift,kotlin,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000951,job011,0.728175163269043,40,40,swift,kotlin,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000913,job011,0.7250640392303467,41,41,swift,kotlin,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000896,job011,0.7244107723236084,42,42,kotlin,swift,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000955,job011,0.7216363549232483,43,43,swift,kotlin,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000905,job011,0.7202084064483643,44,44,swift,kotlin,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000908,job011,0.7198107242584229,45,45,kotlin,swift,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000892,job011,0.7188045978546143,46,46,kotlin,swift,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000886,job011,0.7169921398162842,47,47,swift,kotlin,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000939,job011,0.7140956521034241,48,48,kotlin,swift,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000946,job011,0.711355447769165,49,49,"kotlin, swift",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000910,job011,0.7090071439743042,50,50,kotlin,swift,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000948,job011,0.7070972323417664,51,51,None detected,"kotlin, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000949,job011,0.7051618099212646,52,52,"kotlin, swift",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000899,job011,0.7036771774291992,53,53,kotlin,swift,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000929,job011,0.6998687982559204,54,54,"kotlin, swift",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000940,job011,0.698891282081604,55,55,None detected,"kotlin, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000945,job011,0.6979857683181763,56,56,swift,kotlin,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000928,job011,0.697873592376709,57,57,kotlin,swift,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000919,job011,0.6964309215545654,58,58,swift,kotlin,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000922,job011,0.695406436920166,59,59,kotlin,swift,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000933,job011,0.6926414370536804,60,60,kotlin,swift,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000916,job011,0.6892757415771484,61,61,kotlin,swift,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000881,job011,0.6864218711853027,62,62,None detected,"kotlin, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000904,job011,0.6851949691772461,63,63,kotlin,swift,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000885,job011,0.6725111603736877,64,64,swift,kotlin,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000883,job011,0.6710629463195801,65,65,kotlin,swift,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000953,job011,0.669872522354126,66,66,kotlin,swift,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000925,job011,0.6698350310325623,67,67,None detected,"kotlin, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000909,job011,0.6545366048812866,68,68,None detected,"kotlin, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000917,job011,0.6538352966308594,69,69,None detected,"kotlin, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000942,job011,0.6531350612640381,70,70,None detected,"kotlin, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000894,job011,0.651015043258667,71,71,kotlin,swift,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000887,job011,0.6466662287712097,72,72,None detected,"kotlin, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000926,job011,0.6361196041107178,73,73,None detected,"kotlin, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000888,job011,0.6355736255645752,74,74,"kotlin, swift",None detected,1.0,Detected 2 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 100.0%.
+C000918,job011,0.6319152116775513,75,75,None detected,"kotlin, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000952,job011,0.6215907335281372,76,76,kotlin,swift,0.5,Detected 1 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 50.0%.
+C000931,job011,0.6108970642089844,77,77,None detected,"kotlin, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000954,job011,0.6009373664855957,78,78,None detected,"kotlin, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000901,job011,0.588034987449646,79,79,None detected,"kotlin, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.
+C000893,job011,0.5397942066192627,80,80,None detected,"kotlin, swift",0.0,Detected 0 matching skills out of 2 skills identified in the job description. Keyword-based skill coverage: 0.0%.

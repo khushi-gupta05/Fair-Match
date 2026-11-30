@@ -1,0 +1,13 @@
+job_id,original_top10_count,fair_top10_count,retained_candidates,retention_percent,changed_candidates
+job000,10,10,10,100.0,0
+job001,10,10,8,80.0,2
+job002,10,10,8,80.0,2
+job003,10,10,8,80.0,2
+job004,10,10,7,70.0,3
+job005,10,10,7,70.0,3
+job006,10,10,9,90.0,1
+job007,10,10,9,90.0,1
+job008,10,10,9,90.0,1
+job009,10,10,10,100.0,0
+job010,10,10,8,80.0,2
+job011,10,10,10,100.0,0
