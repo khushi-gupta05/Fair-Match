@@ -1,0 +1,39 @@
+{
+  "final_evaluation": false,
+  "inputs_code_sha256": {
+    "app\\requirements.txt": "89de9f4143ac8a14204a48bf664891db0ab504a94ceed62f13cd2fd7938c440e",
+    "docs\\local_model_manifest.json": "964bf4b5d78ce52c9afa267244a8a83b038e13cf2d2fb69a1c26d940c4ab41c8",
+    "requirements.txt": "abe7540388dcdbc61dc6a007e221bd24f41a2418ad67eadf6ea39be9316ecc83",
+    "results\\audit\\phase1_86c601b9a3b430aa\\pooled_evaluation_dataset.csv": "16450e7bc29fd88ca3f2bda7783cac5f5902fb7fa32485c8894328be894d0c78",
+    "results\\fairmatch_ranked_results.csv": "8e823257ce744572ecaf43188fbed5c7843882191147db4c547b74319f3d730b",
+    "src\\fairmatch\\__init__.py": "f9184243c1af1799a9edaf31f446369b6a4fc920dafa1e7b641ed6674600f97a",
+    "src\\fairmatch\\app_service.py": "6101600c8a812aff717023f08f93363df36e1eb486ae6985e136be78494510ea",
+    "src\\fairmatch\\data_validation.py": "7d4e61af31777d21c76e128f079cc4ce7b2db4604f4b0af5d241f65e94006b81",
+    "src\\fairmatch\\evaluation.py": "6efe0ccab0005c91fc926377c2c1ffc75b1722b51b4ebe22f7aee357c7a6b9cd",
+    "src\\fairmatch\\evaluation_plots.py": "39c1fa33dd28633a2f75a13d965a9dcd93d125cf3e9a24ee0ea9c1c5cc68ce0b",
+    "src\\fairmatch\\explanation_validation.py": "cb980139e2e6db775644ee177d1dce38832c43f4dc93338675f5c230ca2605f8",
+    "src\\fairmatch\\explanations.py": "da49da6d70ee3aca4f5077fbb5764dfc7532c01d19002ff0ad3241f47edbccb3",
+    "src\\fairmatch\\fairness.py": "f48cc44cbc4b73f6c248fc0d34bb06c47bd9e802211c1d54fd02ccd8ae5e85db",
+    "src\\fairmatch\\fairness_evaluation.py": "bee5e1bb02384d7f6fb0e0d373874d0a35c4c0f1a761c4e1cc9a1a7c9fccf953",
+    "src\\fairmatch\\fairness_plots.py": "3b1ca0edbdddfc85d21318b39b61d449c9256b9d0fdbeaeb385b928ad9d7c2cd",
+    "src\\fairmatch\\hybrid.py": "835ae63d903045caffdff1fab27d25781bb8d00768d3fe262f7e053ba0108ada",
+    "src\\fairmatch\\model_loader.py": "fd0316beca757e3bf2ccd6b392e5b0de3d174c61498a6cdb56678ad78f4ca8d9",
+    "src\\fairmatch\\pipeline.py": "c5f577817911eea03f96135c03e4cdf9daa98d5a8e746d8e334e568711b71695",
+    "src\\fairmatch\\pooled_dataset.py": "aacdffe9a558fd75e9ab652392a6d477cf31467a84b94e5213520a3f333b47f9",
+    "src\\fairmatch\\readiness.py": "2ab8da656932a85f883260d754fd7bcd0cabdce45b1373441a6cad513f725ac7",
+    "src\\fairmatch\\reranking.py": "46a801b367095cbe11ea4da6564f7d55ce12fef2c6c80b219fc1ce2fc13b5c6b"
+  },
+  "new_annotations": 41,
+  "outputs_sha256": {
+    "PRIVATE_annotation_key.csv": "7f01bdeba70051551f5ea89608d22579bbd7f0319d083c3ab54b00a09ca0e3d3",
+    "blinded_annotation.csv": "9c1502d8adca94176f91373db6d840f261f9b999185a44493ea66d08fac784de",
+    "coverage.csv": "8246f30f973637544a087266f0f56d2220fe51c41c168c5f485e221ac74d3bbf",
+    "rankings.csv": "41550f880f427ac2bb5d5ee068965d87adfbc892f978fb93344104cce55dccea"
+  },
+  "primary_weights": {
+    "experience": 0.15,
+    "qualifications": 0.05,
+    "semantic": 0.6,
+    "skills": 0.2
+  }
+}

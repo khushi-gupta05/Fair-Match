@@ -1,0 +1,17 @@
+{
+  "inputs_sha256": {
+    "data/pairs_longtext.csv": "92c81597bbd67db301f56f544313a782e59af60f3ef39026354113a7a7531ff2",
+    "results/fairness/phase3_cd1ea83243a73979/rankings.csv": "755834e69ee13d8d4680a5c3c4b50cbcbd71dc554dbf500b2c4e5c9c5df223d4",
+    "src/fairmatch/explanations.py": "da49da6d70ee3aca4f5077fbb5764dfc7532c01d19002ff0ad3241f47edbccb3",
+    "src/fairmatch/explanation_validation.py": "cb980139e2e6db775644ee177d1dce38832c43f4dc93338675f5c230ca2605f8"
+  },
+  "outputs_sha256": {
+    "explanations.jsonl": "4bf2784b7da7dd49ad4f76b22db5a1ded42454ff901556f251b0ded5fb7b6ea2",
+    "review_12_jobs.jsonl": "352db6e28272af52f3612e87c703f48220a3d51bd9060ee2805a2003d8a3edff",
+    "rank_changes.jsonl": "9d9a4773fab76cc5cf1f666cc9de86fc31dd74c7317ce4fb016c3c23162e0776"
+  },
+  "pairs": 960,
+  "review_jobs": 12,
+  "rank_changes_checked": 4628,
+  "independent_human_validation": false
+}

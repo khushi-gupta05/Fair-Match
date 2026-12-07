@@ -1,0 +1,16 @@
+file,rows,columns,score_columns,role
+results/fairmatch_explainability_report.csv,960,candidate_id;job_id;transformer_score;transformer_rank;fairness_aware_rank;matched_skills;missing_skills;skill_coverage;explanation,transformer_score,pair artifact; scores/ranks checked where present
+results/fairmatch_human_annotation_sheet.csv,960,candidate_id;job_id;resume_text;job_text;human_relevance;annotation_notes,,pair artifact; scores/ranks checked where present
+results/fairmatch_human_relevance_template.csv,960,candidate_id;job_id;resume_text;job_text;tfidf_score;transformer_score;transformer_rank;fairness_aware_rank;relevance_rating;rating_reason;_unnamed_11,tfidf_score;transformer_score,pair artifact; scores/ranks checked where present
+results/fairmatch_pooled_annotation.csv,197,candidate_id;job_id;resume_text;job_text;human_relevance;annotation_notes,,pair artifact; scores/ranks checked where present
+results/fairmatch_ranked_results.csv,960,candidate_id;job_id;is_top_school;school_category;resume_text;job_text;resume_wc;job_wc;tfidf_score;transformer_score;skill_coverage;proxy_relevance;tfidf_rank;transformer_rank;fairness_selected;fairness_aware_rank,tfidf_score;transformer_score,pair artifact; scores/ranks checked where present
+results/fairmatch_ranking_tradeoff.csv,12,job_id;original_top10_count;fair_top10_count;retained_candidates;retention_percent;changed_candidates,,historical job summary; keys/numeric finiteness checked; not annotation-based predictions
+results/fairness_aware_comparison.csv,12,job_id;original_selection_difference;fair_selection_difference;absolute_original_difference;absolute_fair_difference,,historical job summary; keys/numeric finiteness checked; not annotation-based predictions
+results/model_score_comparison.csv,960,candidate_id;job_id;tfidf_score;transformer_score,tfidf_score;transformer_score,pair artifact; scores/ranks checked where present
+results/ranking_tradeoff_results.csv,12,job_id;original_top_k;fair_top_k;common_candidates;overlap_rate,,historical job summary; keys/numeric finiteness checked; not annotation-based predictions
+results/transformer_fairness_results.csv,12,job_id;rate_non_top_school;rate_top_school;selection_rate_difference,,historical job summary; keys/numeric finiteness checked; not annotation-based predictions
+notebooks/fairmatch_annotation_template.csv,100,candidate_id;job_id;resume_text;job_text;skill_coverage;proxy_relevance;human_relevance,,pair artifact; scores/ranks checked where present
+notebooks/fairmatch_explainability_report.csv,960,candidate_id;job_id;transformer_score;transformer_rank;fairness_aware_rank;matched_skills;missing_skills;skill_coverage;explanation,transformer_score,pair artifact; scores/ranks checked where present
+notebooks/fairness_utility_fairness_metrics.csv,24,job_id;method;group_0_top10_share;group_1_top10_share;selection_share_difference,,historical job summary; keys/numeric finiteness checked; not annotation-based predictions
+notebooks/proxy_ranking_evaluation.csv,24,job_id;model;Precision@10;Recall@10;MRR;nDCG@10,,historical job summary; keys/numeric finiteness checked; not annotation-based predictions
+notebooks/three_model_proxy_evaluation.csv,36,job_id;model;Precision@10;Recall@10;MRR;nDCG@10,,historical job summary; keys/numeric finiteness checked; not annotation-based predictions

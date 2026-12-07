@@ -1,0 +1,11 @@
+{
+  "actual_local_max_seq_length": 256,
+  "tokenizer_model_max_length": 256,
+  "truncation_side": "right",
+  "resumes_over_limit": 129,
+  "max_resume_tokens": 275,
+  "additional_annotations": 0,
+  "skills_available": 0,
+  "qualifications_available": 0,
+  "experience_available": 0
+}

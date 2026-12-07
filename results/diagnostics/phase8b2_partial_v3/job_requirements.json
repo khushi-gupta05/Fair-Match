@@ -1,0 +1,584 @@
+{
+  "job000": [
+    {
+      "kind": "skill",
+      "name": "asyncio",
+      "level": "expected",
+      "text": "Candidates should demonstrate practical experience with python, sql, microservices, asyncio, flask and a willingness to learn additional tools as needed.",
+      "start": 0,
+      "end": 153,
+      "assessable": true
+    },
+    {
+      "kind": "skill",
+      "name": "communication",
+      "level": "expected",
+      "text": "We expect strong communication, structured problem solving, and an ability to explain decisions with measurable impact.",
+      "start": 807,
+      "end": 927,
+      "assessable": false
+    },
+    {
+      "kind": "skill",
+      "name": "flask",
+      "level": "expected",
+      "text": "Candidates should demonstrate practical experience with python, sql, microservices, asyncio, flask and a willingness to learn additional tools as needed.",
+      "start": 0,
+      "end": 153,
+      "assessable": true
+    },
+    {
+      "kind": "skill",
+      "name": "microservices",
+      "level": "expected",
+      "text": "Candidates should demonstrate practical experience with python, sql, microservices, asyncio, flask and a willingness to learn additional tools as needed.",
+      "start": 0,
+      "end": 153,
+      "assessable": true
+    },
+    {
+      "kind": "skill",
+      "name": "python",
+      "level": "expected",
+      "text": "Candidates should demonstrate practical experience with python, sql, microservices, asyncio, flask and a willingness to learn additional tools as needed.",
+      "start": 0,
+      "end": 153,
+      "assessable": true
+    },
+    {
+      "kind": "skill",
+      "name": "sql",
+      "level": "expected",
+      "text": "Candidates should demonstrate practical experience with python, sql, microservices, asyncio, flask and a willingness to learn additional tools as needed.",
+      "start": 0,
+      "end": 153,
+      "assessable": true
+    }
+  ],
+  "job001": [
+    {
+      "kind": "skill",
+      "name": "communication",
+      "level": "expected",
+      "text": "We expect strong communication, structured problem solving, and an ability to explain decisions with measurable impact.",
+      "start": 516,
+      "end": 636,
+      "assessable": false
+    },
+    {
+      "kind": "skill",
+      "name": "ios",
+      "level": "expected",
+      "text": "Candidates should demonstrate practical experience with ios, push, swiftui, playstore, offline-first and a willingness to learn additional tools as needed.",
+      "start": 140,
+      "end": 296,
+      "assessable": true
+    },
+    {
+      "kind": "skill",
+      "name": "offline-first",
+      "level": "expected",
+      "text": "Candidates should demonstrate practical experience with ios, push, swiftui, playstore, offline-first and a willingness to learn additional tools as needed.",
+      "start": 140,
+      "end": 296,
+      "assessable": true
+    },
+    {
+      "kind": "skill",
+      "name": "playstore",
+      "level": "expected",
+      "text": "Candidates should demonstrate practical experience with ios, push, swiftui, playstore, offline-first and a willingness to learn additional tools as needed.",
+      "start": 140,
+      "end": 296,
+      "assessable": true
+    },
+    {
+      "kind": "skill",
+      "name": "swiftui",
+      "level": "expected",
+      "text": "Candidates should demonstrate practical experience with ios, push, swiftui, playstore, offline-first and a willingness to learn additional tools as needed.",
+      "start": 140,
+      "end": 296,
+      "assessable": true
+    }
+  ],
+  "job002": [
+    {
+      "kind": "skill",
+      "name": "communication",
+      "level": "expected",
+      "text": "We expect strong communication, structured problem solving, and an ability to explain decisions with measurable impact.",
+      "start": 140,
+      "end": 260,
+      "assessable": false
+    },
+    {
+      "kind": "skill",
+      "name": "dbt",
+      "level": "expected",
+      "text": "Candidates should demonstrate practical experience with hive, dbt, batch, trino, elt and a willingness to learn additional tools as needed.",
+      "start": 260,
+      "end": 400,
+      "assessable": true
+    },
+    {
+      "kind": "skill",
+      "name": "elt",
+      "level": "expected",
+      "text": "Candidates should demonstrate practical experience with hive, dbt, batch, trino, elt and a willingness to learn additional tools as needed.",
+      "start": 260,
+      "end": 400,
+      "assessable": true
+    },
+    {
+      "kind": "skill",
+      "name": "hive",
+      "level": "expected",
+      "text": "Candidates should demonstrate practical experience with hive, dbt, batch, trino, elt and a willingness to learn additional tools as needed.",
+      "start": 260,
+      "end": 400,
+      "assessable": true
+    },
+    {
+      "kind": "skill",
+      "name": "trino",
+      "level": "expected",
+      "text": "Candidates should demonstrate practical experience with hive, dbt, batch, trino, elt and a willingness to learn additional tools as needed.",
+      "start": 260,
+      "end": 400,
+      "assessable": true
+    }
+  ],
+  "job003": [
+    {
+      "kind": "skill",
+      "name": "communication",
+      "level": "expected",
+      "text": "We expect strong communication, structured problem solving, and an ability to explain decisions with measurable impact.",
+      "start": 881,
+      "end": 1001,
+      "assessable": false
+    },
+    {
+      "kind": "skill",
+      "name": "fastapi",
+      "level": "expected",
+      "text": "Candidates should demonstrate practical experience with python, redis, microservices, sql, fastapi and a willingness to learn additional tools as needed.",
+      "start": 0,
+      "end": 153,
+      "assessable": true
+    },
+    {
+      "kind": "skill",
+      "name": "microservices",
+      "level": "expected",
+      "text": "Candidates should demonstrate practical experience with python, redis, microservices, sql, fastapi and a willingness to learn additional tools as needed.",
+      "start": 0,
+      "end": 153,
+      "assessable": true
+    },
+    {
+      "kind": "skill",
+      "name": "python",
+      "level": "expected",
+      "text": "Candidates should demonstrate practical experience with python, redis, microservices, sql, fastapi and a willingness to learn additional tools as needed.",
+      "start": 0,
+      "end": 153,
+      "assessable": true
+    },
+    {
+      "kind": "skill",
+      "name": "redis",
+      "level": "expected",
+      "text": "Candidates should demonstrate practical experience with python, redis, microservices, sql, fastapi and a willingness to learn additional tools as needed.",
+      "start": 0,
+      "end": 153,
+      "assessable": true
+    },
+    {
+      "kind": "skill",
+      "name": "sql",
+      "level": "expected",
+      "text": "Candidates should demonstrate practical experience with python, redis, microservices, sql, fastapi and a willingness to learn additional tools as needed.",
+      "start": 0,
+      "end": 153,
+      "assessable": true
+    }
+  ],
+  "job004": [
+    {
+      "kind": "skill",
+      "name": "communication",
+      "level": "expected",
+      "text": "We expect strong communication, structured problem solving, and an ability to explain decisions with measurable impact.",
+      "start": 403,
+      "end": 523,
+      "assessable": false
+    },
+    {
+      "kind": "skill",
+      "name": "nlp",
+      "level": "expected",
+      "text": "Candidates should demonstrate practical experience with labeling, tensorflow, nlp, retrieval, metrics and a willingness to learn additional tools as needed.",
+      "start": 980,
+      "end": 1137,
+      "assessable": true
+    },
+    {
+      "kind": "skill",
+      "name": "retrieval",
+      "level": "expected",
+      "text": "Candidates should demonstrate practical experience with labeling, tensorflow, nlp, retrieval, metrics and a willingness to learn additional tools as needed.",
+      "start": 980,
+      "end": 1137,
+      "assessable": true
+    },
+    {
+      "kind": "skill",
+      "name": "tensorflow",
+      "level": "expected",
+      "text": "Candidates should demonstrate practical experience with labeling, tensorflow, nlp, retrieval, metrics and a willingness to learn additional tools as needed.",
+      "start": 980,
+      "end": 1137,
+      "assessable": true
+    }
+  ],
+  "job005": [
+    {
+      "kind": "skill",
+      "name": "communication",
+      "level": "expected",
+      "text": "We expect strong communication, structured problem solving, and an ability to explain decisions with measurable impact.",
+      "start": 375,
+      "end": 495,
+      "assessable": false
+    },
+    {
+      "kind": "skill",
+      "name": "cuda",
+      "level": "expected",
+      "text": "Candidates should demonstrate practical experience with tensorflow, retrieval, feature-store, metrics, cuda and a willingness to learn additional tools as needed.",
+      "start": 212,
+      "end": 375,
+      "assessable": true
+    },
+    {
+      "kind": "skill",
+      "name": "feature-store",
+      "level": "expected",
+      "text": "Candidates should demonstrate practical experience with tensorflow, retrieval, feature-store, metrics, cuda and a willingness to learn additional tools as needed.",
+      "start": 212,
+      "end": 375,
+      "assessable": true
+    },
+    {
+      "kind": "skill",
+      "name": "retrieval",
+      "level": "expected",
+      "text": "Candidates should demonstrate practical experience with tensorflow, retrieval, feature-store, metrics, cuda and a willingness to learn additional tools as needed.",
+      "start": 212,
+      "end": 375,
+      "assessable": true
+    },
+    {
+      "kind": "skill",
+      "name": "tensorflow",
+      "level": "expected",
+      "text": "Candidates should demonstrate practical experience with tensorflow, retrieval, feature-store, metrics, cuda and a willingness to learn additional tools as needed.",
+      "start": 212,
+      "end": 375,
+      "assessable": true
+    }
+  ],
+  "job006": [
+    {
+      "kind": "skill",
+      "name": "android",
+      "level": "expected",
+      "text": "Candidates should demonstrate practical experience with swiftui, compose, ios, android, react-native and a willingness to learn additional tools as needed.",
+      "start": 487,
+      "end": 643,
+      "assessable": true
+    },
+    {
+      "kind": "skill",
+      "name": "communication",
+      "level": "expected",
+      "text": "We expect strong communication, structured problem solving, and an ability to explain decisions with measurable impact.",
+      "start": 140,
+      "end": 260,
+      "assessable": false
+    },
+    {
+      "kind": "skill",
+      "name": "ios",
+      "level": "expected",
+      "text": "Candidates should demonstrate practical experience with swiftui, compose, ios, android, react-native and a willingness to learn additional tools as needed.",
+      "start": 487,
+      "end": 643,
+      "assessable": true
+    },
+    {
+      "kind": "skill",
+      "name": "react-native",
+      "level": "expected",
+      "text": "Candidates should demonstrate practical experience with swiftui, compose, ios, android, react-native and a willingness to learn additional tools as needed.",
+      "start": 487,
+      "end": 643,
+      "assessable": true
+    },
+    {
+      "kind": "skill",
+      "name": "swiftui",
+      "level": "expected",
+      "text": "Candidates should demonstrate practical experience with swiftui, compose, ios, android, react-native and a willingness to learn additional tools as needed.",
+      "start": 487,
+      "end": 643,
+      "assessable": true
+    }
+  ],
+  "job007": [
+    {
+      "kind": "skill",
+      "name": "communication",
+      "level": "expected",
+      "text": "We expect strong communication, structured problem solving, and an ability to explain decisions with measurable impact.",
+      "start": 0,
+      "end": 119,
+      "assessable": false
+    },
+    {
+      "kind": "skill",
+      "name": "offline-first",
+      "level": "expected",
+      "text": "Candidates should demonstrate practical experience with offline-first, push, react-native, swift, compose and a willingness to learn additional tools as needed.",
+      "start": 733,
+      "end": 894,
+      "assessable": true
+    },
+    {
+      "kind": "skill",
+      "name": "react-native",
+      "level": "expected",
+      "text": "Candidates should demonstrate practical experience with offline-first, push, react-native, swift, compose and a willingness to learn additional tools as needed.",
+      "start": 733,
+      "end": 894,
+      "assessable": true
+    },
+    {
+      "kind": "skill",
+      "name": "swift",
+      "level": "expected",
+      "text": "Candidates should demonstrate practical experience with offline-first, push, react-native, swift, compose and a willingness to learn additional tools as needed.",
+      "start": 733,
+      "end": 894,
+      "assessable": true
+    }
+  ],
+  "job008": [
+    {
+      "kind": "skill",
+      "name": "android",
+      "level": "expected",
+      "text": "Candidates should demonstrate practical experience with android, push, kotlin, react-native, swiftui and a willingness to learn additional tools as needed.",
+      "start": 0,
+      "end": 155,
+      "assessable": true
+    },
+    {
+      "kind": "skill",
+      "name": "communication",
+      "level": "expected",
+      "text": "We expect strong communication, structured problem solving, and an ability to explain decisions with measurable impact.",
+      "start": 417,
+      "end": 537,
+      "assessable": false
+    },
+    {
+      "kind": "skill",
+      "name": "kotlin",
+      "level": "expected",
+      "text": "Candidates should demonstrate practical experience with android, push, kotlin, react-native, swiftui and a willingness to learn additional tools as needed.",
+      "start": 0,
+      "end": 155,
+      "assessable": true
+    },
+    {
+      "kind": "skill",
+      "name": "react-native",
+      "level": "expected",
+      "text": "Candidates should demonstrate practical experience with android, push, kotlin, react-native, swiftui and a willingness to learn additional tools as needed.",
+      "start": 0,
+      "end": 155,
+      "assessable": true
+    },
+    {
+      "kind": "skill",
+      "name": "swiftui",
+      "level": "expected",
+      "text": "Candidates should demonstrate practical experience with android, push, kotlin, react-native, swiftui and a willingness to learn additional tools as needed.",
+      "start": 0,
+      "end": 155,
+      "assessable": true
+    }
+  ],
+  "job009": [
+    {
+      "kind": "skill",
+      "name": "asyncio",
+      "level": "expected",
+      "text": "Candidates should demonstrate practical experience with postgres, sql, microservices, python, asyncio and a willingness to learn additional tools as needed.",
+      "start": 499,
+      "end": 656,
+      "assessable": true
+    },
+    {
+      "kind": "skill",
+      "name": "communication",
+      "level": "expected",
+      "text": "We expect strong communication, structured problem solving, and an ability to explain decisions with measurable impact.",
+      "start": 1156,
+      "end": 1276,
+      "assessable": false
+    },
+    {
+      "kind": "skill",
+      "name": "microservices",
+      "level": "expected",
+      "text": "Candidates should demonstrate practical experience with postgres, sql, microservices, python, asyncio and a willingness to learn additional tools as needed.",
+      "start": 499,
+      "end": 656,
+      "assessable": true
+    },
+    {
+      "kind": "skill",
+      "name": "postgresql",
+      "level": "expected",
+      "text": "Candidates should demonstrate practical experience with postgres, sql, microservices, python, asyncio and a willingness to learn additional tools as needed.",
+      "start": 499,
+      "end": 656,
+      "assessable": true
+    },
+    {
+      "kind": "skill",
+      "name": "python",
+      "level": "expected",
+      "text": "Candidates should demonstrate practical experience with postgres, sql, microservices, python, asyncio and a willingness to learn additional tools as needed.",
+      "start": 499,
+      "end": 656,
+      "assessable": true
+    },
+    {
+      "kind": "skill",
+      "name": "sql",
+      "level": "expected",
+      "text": "Candidates should demonstrate practical experience with postgres, sql, microservices, python, asyncio and a willingness to learn additional tools as needed.",
+      "start": 499,
+      "end": 656,
+      "assessable": true
+    }
+  ],
+  "job010": [
+    {
+      "kind": "skill",
+      "name": "communication",
+      "level": "expected",
+      "text": "We expect strong communication, structured problem solving, and an ability to explain decisions with measurable impact.",
+      "start": 1017,
+      "end": 1137,
+      "assessable": false
+    },
+    {
+      "kind": "skill",
+      "name": "css",
+      "level": "expected",
+      "text": "Candidates should demonstrate practical experience with ssr, typescript, css, webpack, tailwind and a willingness to learn additional tools as needed.",
+      "start": 115,
+      "end": 266,
+      "assessable": true
+    },
+    {
+      "kind": "skill",
+      "name": "ssr",
+      "level": "expected",
+      "text": "Candidates should demonstrate practical experience with ssr, typescript, css, webpack, tailwind and a willingness to learn additional tools as needed.",
+      "start": 115,
+      "end": 266,
+      "assessable": true
+    },
+    {
+      "kind": "skill",
+      "name": "tailwind",
+      "level": "expected",
+      "text": "Candidates should demonstrate practical experience with ssr, typescript, css, webpack, tailwind and a willingness to learn additional tools as needed.",
+      "start": 115,
+      "end": 266,
+      "assessable": true
+    },
+    {
+      "kind": "skill",
+      "name": "typescript",
+      "level": "expected",
+      "text": "Candidates should demonstrate practical experience with ssr, typescript, css, webpack, tailwind and a willingness to learn additional tools as needed.",
+      "start": 115,
+      "end": 266,
+      "assessable": true
+    },
+    {
+      "kind": "skill",
+      "name": "webpack",
+      "level": "expected",
+      "text": "Candidates should demonstrate practical experience with ssr, typescript, css, webpack, tailwind and a willingness to learn additional tools as needed.",
+      "start": 115,
+      "end": 266,
+      "assessable": true
+    }
+  ],
+  "job011": [
+    {
+      "kind": "skill",
+      "name": "appstore",
+      "level": "expected",
+      "text": "Candidates should demonstrate practical experience with ios, swift, kotlin, appstore, push and a willingness to learn additional tools as needed.",
+      "start": 856,
+      "end": 1002,
+      "assessable": true
+    },
+    {
+      "kind": "skill",
+      "name": "communication",
+      "level": "expected",
+      "text": "We expect strong communication, structured problem solving, and an ability to explain decisions with measurable impact.",
+      "start": 498,
+      "end": 618,
+      "assessable": false
+    },
+    {
+      "kind": "skill",
+      "name": "ios",
+      "level": "expected",
+      "text": "Candidates should demonstrate practical experience with ios, swift, kotlin, appstore, push and a willingness to learn additional tools as needed.",
+      "start": 856,
+      "end": 1002,
+      "assessable": true
+    },
+    {
+      "kind": "skill",
+      "name": "kotlin",
+      "level": "expected",
+      "text": "Candidates should demonstrate practical experience with ios, swift, kotlin, appstore, push and a willingness to learn additional tools as needed.",
+      "start": 856,
+      "end": 1002,
+      "assessable": true
+    },
+    {
+      "kind": "skill",
+      "name": "swift",
+      "level": "expected",
+      "text": "Candidates should demonstrate practical experience with ios, swift, kotlin, appstore, push and a willingness to learn additional tools as needed.",
+      "start": 856,
+      "end": 1002,
+      "assessable": true
+    }
+  ]
+}

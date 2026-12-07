@@ -1,0 +1,13 @@
+job_id,source_pairs,judged_pairs,tfidf_predictions,transformer_predictions,relevant_judged_pairs,has_at_least_10_judgments,flagged_pairs
+job000,80,15,15,15,14,true,10
+job001,80,18,18,18,17,true,11
+job002,80,18,18,18,18,true,7
+job003,80,16,16,16,14,true,6
+job004,80,15,15,15,14,true,8
+job005,80,16,16,16,15,true,11
+job006,80,19,19,19,19,true,9
+job007,80,15,15,15,15,true,7
+job008,80,16,16,16,16,true,6
+job009,80,14,14,14,14,true,4
+job010,80,18,18,18,18,true,7
+job011,80,17,17,17,17,true,10

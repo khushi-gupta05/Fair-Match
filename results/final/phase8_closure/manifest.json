@@ -1,0 +1,13 @@
+{
+  "inputs": {
+    "results\\diagnostics\\phase8b2_partial_v3\\rankings.csv": "dc7f071615ca24e09d3ac6facc4324bf8a8410aea24cf27d056bb9102b5de736",
+    "results\\final\\phase8b2_v3_comparison\\per_job.csv": "94e5af56901103accac3ae20e1f445c4a16c02d677929d49a1561882e5fc4a57",
+    "results\\fairmatch_ranked_results.csv": "8e823257ce744572ecaf43188fbed5c7843882191147db4c547b74319f3d730b"
+  },
+  "outputs": {
+    "v3_fairness.csv": "72bdcf60718635db463137471dc68d4f02f24ee448963e52f7ae4f0c23d161d0",
+    "paired_uncertainty.csv": "42fab3d9d848d8ec3852da2847f9a1511eb56d9dd7d346a4c4005870926b5cd1"
+  },
+  "seed": 20261206,
+  "resamples": 10000
+}

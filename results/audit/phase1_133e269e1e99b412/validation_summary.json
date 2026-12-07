@@ -1,0 +1,71 @@
+{
+  "protocol_id": "fairmatch-pooled-v1",
+  "structural_validation": "passed",
+  "phase_1_complete": false,
+  "phase_2_readiness": "NOT READY",
+  "readiness_reason": "Required IPR-I/Complete/Draft research-document alignment not verified; documents unavailable",
+  "pooled_dataset_constructed": true,
+  "inputs_sha256": {
+    "data/pairs_longtext.csv": "92c81597bbd67db301f56f544313a782e59af60f3ef39026354113a7a7531ff2",
+    "results/fairmatch_ranked_results.csv": "8e823257ce744572ecaf43188fbed5c7843882191147db4c547b74319f3d730b",
+    "results/model_score_comparison.csv": "b60c3438c335cdd72d9227c19c94e5bba60d8f7a3f63a2b9e3d155e96c15a319",
+    "results/fairmatch_human_relevance_template.csv": "b68c7a1027fd61b302007ae6756e44fa3e8c40d4bee46acb35ba4cbc99d2f417",
+    "results/fairmatch_human_annotation_sheet.csv": "534b10774a00f77c26bfa167e0d1fdb6f5b26789dea6aa28c472a48902c47e9c",
+    "results/fairmatch_pooled_annotation.csv": "463496aa990c0f83d8d7b4a87ad4b047f0ccd3e3472cf56c922f03c29c0ddab6",
+    "results/fairmatch_pooled_annotation_completed.xlsx": "884133ada0de3cdae8f2a893d76c83b60fe248d845058f8414cc1118b7a2138d",
+    "notebooks/fairmatch_annotation_template.csv": "dea771b56115cff52d7bf3eae67a2feac369905b676986241e157ba1f65c8efe",
+    "results/fairmatch_explainability_report.csv": "6a7c4ee32dfce745baddbcb17b0bbca81da170e14acaa5ed30e4ca42abb154bd",
+    "results/fairmatch_ranking_tradeoff.csv": "9df97840dd2011aad339fcfdb2d020fd4914bdb24d8536bc2824b2f543cf3bf5",
+    "results/fairness_aware_comparison.csv": "7b8491279a1f192dcbd399667ad96b9edc8b33068eed1125ee5422700279085a",
+    "results/ranking_tradeoff_results.csv": "8d3dd752743789096e7ebe923b6ea3846364902d108e98b135afc350a1173a80",
+    "results/transformer_fairness_results.csv": "9001710c104baf717a32bdaf05b17ff058d134bf9352952c1912c11380c6c987",
+    "notebooks/fairmatch_explainability_report.csv": "6a7c4ee32dfce745baddbcb17b0bbca81da170e14acaa5ed30e4ca42abb154bd",
+    "notebooks/fairness_utility_fairness_metrics.csv": "db1b93d118cc6fd5c34875c564b6c07d08480f6381f7f571d17e8753177a5d3c",
+    "notebooks/proxy_ranking_evaluation.csv": "a61e08bec7507c775c768aef1679c70e4649d1caaec372ddd334ce07877c58d9",
+    "notebooks/three_model_proxy_evaluation.csv": "c93adf16342f97c8eb4f5ad852fa0384a97c47a1b12c5bdfa1d8799419bbc2aa",
+    "docs/phase1_decisions.json": "44037230fa84336c41637123c783397b6664f654faa427ac4f1b4a67ccbbf520"
+  },
+  "pipeline_sha256": {
+    "pooled_dataset.py": "2349d32af87689227a46d082ad646dbb117746bcee03d5803eb24bec050401c1",
+    "data_validation.py": "c4e686b96b2a9fae786fd9a80d89514544b132240de1b73dfc0c83afa0c359a1"
+  },
+  "source_pairs": 960,
+  "source_jobs": 12,
+  "original_pool_pairs": 197,
+  "completed_pairs": 197,
+  "duplicate_pairs": 0,
+  "missing_pool_pairs": 0,
+  "extra_pool_pairs": 0,
+  "missing_labels": 0,
+  "invalid_labels": 0,
+  "missing_notes": 0,
+  "label_counts": {
+    "1": 6,
+    "2": 62,
+    "3": 129
+  },
+  "tfidf_full_predictions": 960,
+  "transformer_full_predictions": 960,
+  "tfidf_judged_predictions": 197,
+  "transformer_judged_predictions": 197,
+  "missing_judged_predictions": 0,
+  "excluded_unjudged_pairs": 763,
+  "jobs_sufficient_for_k10": 12,
+  "review_entries": 107,
+  "flagged_pairs": 96,
+  "concern_counts": {
+    "explicit_uncertainty": 90,
+    "legacy_scale_unreconciled": 9,
+    "missing_skill_mentioned": 8
+  },
+  "score_max_absolute_differences": {
+    "scores.tfidf_score": 0.0,
+    "scores.transformer_score": 0.0,
+    "legacy.tfidf_score": 4.996525415634778e-10,
+    "legacy.transformer_score": 0.0
+  },
+  "missing_fairness_top10_judgments_outside_scope": 15,
+  "screening_limitations": "Literal note checks only; no independent relabeling, semantic verification or inter-annotator agreement",
+  "label_policy": "All approved workbook labels retained unchanged, including flags; legacy ratings not merged",
+  "research_document_alignment": "Not verified"
+}

@@ -1,0 +1,26 @@
+{
+    "date":  "2026-12-07",
+    "source_sha256":  "87a032b27980718b0855bf462ea2867062836dd349e737fa18a525f13f1ca173",
+    "approved":  16,
+    "remaining":  31,
+    "corrections":  [
+                        {
+                            "annotation_id":  "P0003",
+                            "proposed_relevance":  "3",
+                            "reviewed_relevance":  "2"
+                        },
+                        {
+                            "annotation_id":  "P0017",
+                            "proposed_relevance":  "3",
+                            "reviewed_relevance":  "2"
+                        },
+                        {
+                            "annotation_id":  "P0036",
+                            "proposed_relevance":  "3",
+                            "reviewed_relevance":  "2"
+                        }
+                    ],
+    "all_47_approved":  false,
+    "merged_into_evaluation_pool":  false,
+    "comparative_experiments_run":  false
+}

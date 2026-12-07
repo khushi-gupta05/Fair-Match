@@ -1,0 +1,26 @@
+{
+  "run_id": "3d94b55c6b87fae5",
+  "validator_sha256": "9d5badc61f0a17cbf6eafbc3607f35b13e8cc95eef58ffc2b66d492fc7e42a68",
+  "inputs_sha256": {
+    "data/pairs_longtext.csv": "92c81597bbd67db301f56f544313a782e59af60f3ef39026354113a7a7531ff2",
+    "results/fairmatch_ranked_results.csv": "8e823257ce744572ecaf43188fbed5c7843882191147db4c547b74319f3d730b",
+    "results/model_score_comparison.csv": "b60c3438c335cdd72d9227c19c94e5bba60d8f7a3f63a2b9e3d155e96c15a319",
+    "results/fairmatch_human_relevance_template.csv": "b68c7a1027fd61b302007ae6756e44fa3e8c40d4bee46acb35ba4cbc99d2f417",
+    "results/fairmatch_human_annotation_sheet.csv": "534b10774a00f77c26bfa167e0d1fdb6f5b26789dea6aa28c472a48902c47e9c",
+    "results/fairmatch_pooled_annotation.csv": "463496aa990c0f83d8d7b4a87ad4b047f0ccd3e3472cf56c922f03c29c0ddab6",
+    "results/fairmatch_pooled_annotation_completed.xlsx": "884133ada0de3cdae8f2a893d76c83b60fe248d845058f8414cc1118b7a2138d",
+    "notebooks/fairmatch_annotation_template.csv": "dea771b56115cff52d7bf3eae67a2feac369905b676986241e157ba1f65c8efe"
+  },
+  "python_version": "3.14.6",
+  "dependencies": "Python standard library only",
+  "phase_1_complete": false,
+  "outputs_sha256": {
+    "annotation_join_report.csv": "c3115240835114a9b7b4a3fb2b40d5860a8e12a1f6dfc7c62e891292a83ac4d9",
+    "annotation_sample_header_repaired.csv": "787ecd4af55daa9cc7c3431c4a483b9988b410eebe840ba47fc3f892909856f0",
+    "legacy_template_preserved_columns.csv": "4ee89c96caf4790b0706fb7b98dbecddab76928f1f688fc4c37e82e6114d08e4",
+    "missing_fairness_annotations.csv": "9071a067541df6962f5058745db0d46437b39edfd3e75274835880e8ff21f63e",
+    "rating_overlap_review.csv": "c330a3698bbf967ac40f8226d9bedd593b3d6324cf9fd2eab5d60e277bc336cf",
+    "top10_judgment_coverage.csv": "6b14db9e5edd27f2e4e47483d866558a835ef460c618b18db1430bf1e220acc6",
+    "validation_summary.json": "0691b419d1f6f3b28d4f9c53d1d329e2dbaf907339a3f528bb8fe468d4188fe1"
+  }
+}

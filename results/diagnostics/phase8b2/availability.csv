@@ -1,0 +1,13 @@
+﻿job_id,n,expected_skills,skills_before,experience_before,qualifications_before,skills_after,experience_after,qualifications_after
+job000,80,6,0,0,0,0,0,0
+job001,80,5,0,0,0,0,0,0
+job002,80,5,0,0,0,0,0,0
+job003,80,6,0,0,0,0,0,0
+job004,80,4,0,0,0,0,0,0
+job005,80,5,0,0,0,0,0,0
+job006,80,5,0,0,0,0,0,0
+job007,80,4,0,0,0,0,0,0
+job008,80,5,0,0,0,0,0,0
+job009,80,6,0,0,0,0,0,0
+job010,80,6,0,0,0,0,0,0
+job011,80,5,0,0,0,0,0,0

@@ -1,0 +1,13 @@
+﻿job_id,expected_skills,top10_overlap,lexical_skill_coverage,semantic_skill_coverage
+job000,asyncio;communication;flask;microservices;python;sql,5,0.6,0.45
+job001,communication;ios;offline-first;playstore;swiftui,2,0.5,0.46
+job002,communication;dbt;elt;hive;trino,2,0.58,0.42
+job003,communication;fastapi;microservices;python;redis;sql,4,0.5499999999999999,0.41666666666666663
+job004,communication;nlp;retrieval;tensorflow,5,0.6,0.5
+job005,communication;cuda;feature-store;retrieval;tensorflow,4,0.52,0.48
+job006,android;communication;ios;react-native;swiftui,1,0.54,0.4
+job007,communication;offline-first;react-native;swift,5,0.475,0.4
+job008,android;communication;kotlin;react-native;swiftui,4,0.56,0.46
+job009,asyncio;communication;microservices;postgresql;python;sql,6,0.6,0.48333333333333334
+job010,communication;css;ssr;tailwind;typescript;webpack,2,0.6,0.43333333333333335
+job011,appstore;communication;ios;kotlin;swift,3,0.56,0.48
