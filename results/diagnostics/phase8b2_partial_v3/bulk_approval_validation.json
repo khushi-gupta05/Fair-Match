@@ -1,0 +1,11 @@
+{
+    "date":  "2026-12-07",
+    "source_sha256":  "0018cdf8cd50b48c2e31df5c2bfa114c08a2099ac3996e00199af265a85594e4",
+    "bulk_approved":  31,
+    "individually_reviewed":  16,
+    "unique_additional_pairs":  47,
+    "overlap_with_238":  0,
+    "merged":  false,
+    "reason":  "Current protocol documents personal review and approval; bulk-only inclusion not explicitly authorized by protocol",
+    "comparative_experiments_run":  false
+}

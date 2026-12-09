@@ -1,0 +1,93 @@
+{
+  "structural_validation": "passed",
+  "phase_1_complete": false,
+  "evaluation_ready": false,
+  "counts": {
+    "dataset": 960,
+    "predictions": 960,
+    "scores": 960,
+    "legacy": 960,
+    "full_sheet": 960,
+    "pool": 197,
+    "sample": 100,
+    "completed": 197
+  },
+  "jobs": {
+    "job000": 80,
+    "job001": 80,
+    "job002": 80,
+    "job003": 80,
+    "job004": 80,
+    "job005": 80,
+    "job006": 80,
+    "job007": 80,
+    "job008": 80,
+    "job009": 80,
+    "job010": 80,
+    "job011": 80
+  },
+  "school_category": {
+    "A": 319,
+    "B": 152,
+    "C": 323,
+    "D": 166
+  },
+  "completed_raw_labels": {
+    "1": 6,
+    "2": 62,
+    "3": 129
+  },
+  "legacy_labels_present": 9,
+  "overlapping_ratings": 9,
+  "conditional_disagreements": 3,
+  "missing_fairness_top10_judgments": 15,
+  "score_max_absolute_differences": {
+    "scores.tfidf_score": 0.0,
+    "scores.transformer_score": 0.0,
+    "legacy.tfidf_score": 4.996525415634778e-10,
+    "legacy.transformer_score": 0.0
+  },
+  "derived_header_repairs": {
+    "results/fairmatch_human_relevance_template.csv": [
+      {
+        "column": "11",
+        "original": "",
+        "derived": "_unnamed_11"
+      }
+    ],
+    "notebooks/fairmatch_annotation_template.csv": [
+      {
+        "column": "1",
+        "original": "  ",
+        "derived": "candidate_id"
+      }
+    ]
+  },
+  "unnamed_populated_cells": [
+    {
+      "source": "results/fairmatch_human_relevance_template.csv",
+      "candidate_id": "C000033",
+      "job_id": "job000",
+      "column": "_unnamed_11",
+      "value": "requirements"
+    }
+  ],
+  "pending_decisions": [
+    "Research documents and scope reconciliation",
+    "Dataset source and category definitions",
+    "Annotation authorship, AI assistance and independent review",
+    "Rubric and label-scale approval",
+    "Adjudication of overlapping ratings",
+    "Judgment coverage and metric universe"
+  ],
+  "inputs_sha256": {
+    "data/pairs_longtext.csv": "92c81597bbd67db301f56f544313a782e59af60f3ef39026354113a7a7531ff2",
+    "results/fairmatch_ranked_results.csv": "8e823257ce744572ecaf43188fbed5c7843882191147db4c547b74319f3d730b",
+    "results/model_score_comparison.csv": "b60c3438c335cdd72d9227c19c94e5bba60d8f7a3f63a2b9e3d155e96c15a319",
+    "results/fairmatch_human_relevance_template.csv": "b68c7a1027fd61b302007ae6756e44fa3e8c40d4bee46acb35ba4cbc99d2f417",
+    "results/fairmatch_human_annotation_sheet.csv": "534b10774a00f77c26bfa167e0d1fdb6f5b26789dea6aa28c472a48902c47e9c",
+    "results/fairmatch_pooled_annotation.csv": "463496aa990c0f83d8d7b4a87ad4b047f0ccd3e3472cf56c922f03c29c0ddab6",
+    "results/fairmatch_pooled_annotation_completed.xlsx": "884133ada0de3cdae8f2a893d76c83b60fe248d845058f8414cc1118b7a2138d",
+    "notebooks/fairmatch_annotation_template.csv": "dea771b56115cff52d7bf3eae67a2feac369905b676986241e157ba1f65c8efe"
+  }
+}

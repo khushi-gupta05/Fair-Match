@@ -1,0 +1,22 @@
+{
+  "inputs_sha256": {
+    "src\\fairmatch\\hybrid_v3.py": "a48e18313abda014604d9242c840b3ec9cb13d48829c31edaa5525adf85788d4",
+    "src\\fairmatch\\hybrid_v2.py": "060a9c5b4ed882f1ff14a6c220bd31c0ad31afd17d5d9d43c984133f9dba73b4",
+    "src\\fairmatch\\hybrid.py": "835ae63d903045caffdff1fab27d25781bb8d00768d3fe262f7e053ba0108ada",
+    "src\\fairmatch\\explanations.py": "da49da6d70ee3aca4f5077fbb5764dfc7532c01d19002ff0ad3241f47edbccb3",
+    "src\\fairmatch\\partial_audit.py": "dbb1162ea1b9980a298c09a5f696b2c6026e5b6306c4efac38a7218614829a2e",
+    "results\\fairmatch_ranked_results.csv": "8e823257ce744572ecaf43188fbed5c7843882191147db4c547b74319f3d730b",
+    "results\\final\\phase8b\\merged_judgments.csv": "ec9f11af7f8847befd42c55c208a9fb11e5a5622488c6688f9d43c8222d037ce"
+  },
+  "outputs_sha256": {
+    "scores.json": "413d938aeaa71e145aedb0cc8c42642dc0d12ee418b616944ae0c1ecfb0c7b34",
+    "job_requirements.json": "1feedc2dbe6d6fbc1147b2e42d0aa389db4975d277de71967add38648983d78e",
+    "availability.csv": "acb03381bb3d5d42d464e8f8badd10ec65af495da05801da2baca03da61e2b29",
+    "coverage.csv": "18608407ecff61d1607fb6a481521fc36a8b7a45c3c5fb249bbd618eb34577ef",
+    "rankings.csv": "dc7f071615ca24e09d3ac6facc4324bf8a8410aea24cf27d056bb9102b5de736",
+    "blinded_annotation.csv": "3cd31b08b5dfe75eef343225d59a021ecb0fb5c6d1afe599b0404575126964e9",
+    "PRIVATE_annotation_key.csv": "83dd0f15e5becf6c3755e46908f22f5c640f84e34a78561feecde0a0f282c801"
+  },
+  "additional_annotations": 47,
+  "comparative_evaluation": false
+}

@@ -1,0 +1,78 @@
+﻿job_id,kind,name,level,text,start,end
+job000,skill,python,expected,"Candidates should demonstrate practical experience with python, sql, microservices, asyncio, flask and a willingness to learn additional tools as needed.",0,153
+job000,skill,sql,expected,"Candidates should demonstrate practical experience with python, sql, microservices, asyncio, flask and a willingness to learn additional tools as needed.",0,153
+job000,skill,microservices,expected,"Candidates should demonstrate practical experience with python, sql, microservices, asyncio, flask and a willingness to learn additional tools as needed.",0,153
+job000,skill,asyncio,expected,"Candidates should demonstrate practical experience with python, sql, microservices, asyncio, flask and a willingness to learn additional tools as needed.",0,153
+job000,skill,flask,expected,"Candidates should demonstrate practical experience with python, sql, microservices, asyncio, flask and a willingness to learn additional tools as needed.",0,153
+job000,skill,communication,expected,"We expect strong communication, structured problem solving, and an ability to explain decisions with measurable impact.",807,927
+job000,skill,python,expected,"Candidates should demonstrate practical experience with python, sql, microservices, asyncio, flask and a willingness to learn additional tools as needed.",1273,1427
+job000,skill,sql,expected,"Candidates should demonstrate practical experience with python, sql, microservices, asyncio, flask and a willingness to learn additional tools as needed.",1273,1427
+job000,skill,microservices,expected,"Candidates should demonstrate practical experience with python, sql, microservices, asyncio, flask and a willingness to learn additional tools as needed.",1273,1427
+job000,skill,asyncio,expected,"Candidates should demonstrate practical experience with python, sql, microservices, asyncio, flask and a willingness to learn additional tools as needed.",1273,1427
+job000,skill,flask,expected,"Candidates should demonstrate practical experience with python, sql, microservices, asyncio, flask and a willingness to learn additional tools as needed.",1273,1427
+job001,skill,ios,expected,"Candidates should demonstrate practical experience with ios, push, swiftui, playstore, offline-first and a willingness to learn additional tools as needed.",140,296
+job001,skill,swiftui,expected,"Candidates should demonstrate practical experience with ios, push, swiftui, playstore, offline-first and a willingness to learn additional tools as needed.",140,296
+job001,skill,playstore,expected,"Candidates should demonstrate practical experience with ios, push, swiftui, playstore, offline-first and a willingness to learn additional tools as needed.",140,296
+job001,skill,offline-first,expected,"Candidates should demonstrate practical experience with ios, push, swiftui, playstore, offline-first and a willingness to learn additional tools as needed.",140,296
+job001,skill,communication,expected,"We expect strong communication, structured problem solving, and an ability to explain decisions with measurable impact.",516,636
+job002,skill,communication,expected,"We expect strong communication, structured problem solving, and an ability to explain decisions with measurable impact.",140,260
+job002,skill,hive,expected,"Candidates should demonstrate practical experience with hive, dbt, batch, trino, elt and a willingness to learn additional tools as needed.",260,400
+job002,skill,dbt,expected,"Candidates should demonstrate practical experience with hive, dbt, batch, trino, elt and a willingness to learn additional tools as needed.",260,400
+job002,skill,trino,expected,"Candidates should demonstrate practical experience with hive, dbt, batch, trino, elt and a willingness to learn additional tools as needed.",260,400
+job002,skill,elt,expected,"Candidates should demonstrate practical experience with hive, dbt, batch, trino, elt and a willingness to learn additional tools as needed.",260,400
+job003,skill,python,expected,"Candidates should demonstrate practical experience with python, redis, microservices, sql, fastapi and a willingness to learn additional tools as needed.",0,153
+job003,skill,redis,expected,"Candidates should demonstrate practical experience with python, redis, microservices, sql, fastapi and a willingness to learn additional tools as needed.",0,153
+job003,skill,microservices,expected,"Candidates should demonstrate practical experience with python, redis, microservices, sql, fastapi and a willingness to learn additional tools as needed.",0,153
+job003,skill,sql,expected,"Candidates should demonstrate practical experience with python, redis, microservices, sql, fastapi and a willingness to learn additional tools as needed.",0,153
+job003,skill,fastapi,expected,"Candidates should demonstrate practical experience with python, redis, microservices, sql, fastapi and a willingness to learn additional tools as needed.",0,153
+job003,skill,communication,expected,"We expect strong communication, structured problem solving, and an ability to explain decisions with measurable impact.",881,1001
+job003,skill,python,expected,"Candidates should demonstrate practical experience with python, redis, microservices, sql, fastapi and a willingness to learn additional tools as needed.",1273,1427
+job003,skill,redis,expected,"Candidates should demonstrate practical experience with python, redis, microservices, sql, fastapi and a willingness to learn additional tools as needed.",1273,1427
+job003,skill,microservices,expected,"Candidates should demonstrate practical experience with python, redis, microservices, sql, fastapi and a willingness to learn additional tools as needed.",1273,1427
+job003,skill,sql,expected,"Candidates should demonstrate practical experience with python, redis, microservices, sql, fastapi and a willingness to learn additional tools as needed.",1273,1427
+job003,skill,fastapi,expected,"Candidates should demonstrate practical experience with python, redis, microservices, sql, fastapi and a willingness to learn additional tools as needed.",1273,1427
+job004,skill,communication,expected,"We expect strong communication, structured problem solving, and an ability to explain decisions with measurable impact.",403,523
+job004,skill,tensorflow,expected,"Candidates should demonstrate practical experience with labeling, tensorflow, nlp, retrieval, metrics and a willingness to learn additional tools as needed.",980,1137
+job004,skill,nlp,expected,"Candidates should demonstrate practical experience with labeling, tensorflow, nlp, retrieval, metrics and a willingness to learn additional tools as needed.",980,1137
+job004,skill,retrieval,expected,"Candidates should demonstrate practical experience with labeling, tensorflow, nlp, retrieval, metrics and a willingness to learn additional tools as needed.",980,1137
+job005,skill,tensorflow,expected,"Candidates should demonstrate practical experience with tensorflow, retrieval, feature-store, metrics, cuda and a willingness to learn additional tools as needed.",212,375
+job005,skill,retrieval,expected,"Candidates should demonstrate practical experience with tensorflow, retrieval, feature-store, metrics, cuda and a willingness to learn additional tools as needed.",212,375
+job005,skill,feature-store,expected,"Candidates should demonstrate practical experience with tensorflow, retrieval, feature-store, metrics, cuda and a willingness to learn additional tools as needed.",212,375
+job005,skill,cuda,expected,"Candidates should demonstrate practical experience with tensorflow, retrieval, feature-store, metrics, cuda and a willingness to learn additional tools as needed.",212,375
+job005,skill,communication,expected,"We expect strong communication, structured problem solving, and an ability to explain decisions with measurable impact.",375,495
+job006,skill,communication,expected,"We expect strong communication, structured problem solving, and an ability to explain decisions with measurable impact.",140,260
+job006,skill,swiftui,expected,"Candidates should demonstrate practical experience with swiftui, compose, ios, android, react-native and a willingness to learn additional tools as needed.",487,643
+job006,skill,ios,expected,"Candidates should demonstrate practical experience with swiftui, compose, ios, android, react-native and a willingness to learn additional tools as needed.",487,643
+job006,skill,android,expected,"Candidates should demonstrate practical experience with swiftui, compose, ios, android, react-native and a willingness to learn additional tools as needed.",487,643
+job006,skill,react-native,expected,"Candidates should demonstrate practical experience with swiftui, compose, ios, android, react-native and a willingness to learn additional tools as needed.",487,643
+job007,skill,communication,expected,"We expect strong communication, structured problem solving, and an ability to explain decisions with measurable impact.",0,119
+job007,skill,offline-first,expected,"Candidates should demonstrate practical experience with offline-first, push, react-native, swift, compose and a willingness to learn additional tools as needed.",733,894
+job007,skill,react-native,expected,"Candidates should demonstrate practical experience with offline-first, push, react-native, swift, compose and a willingness to learn additional tools as needed.",733,894
+job007,skill,swift,expected,"Candidates should demonstrate practical experience with offline-first, push, react-native, swift, compose and a willingness to learn additional tools as needed.",733,894
+job007,skill,communication,expected,"We expect strong communication, structured problem solving, and an ability to explain decisions with measurable impact.",1279,1399
+job008,skill,android,expected,"Candidates should demonstrate practical experience with android, push, kotlin, react-native, swiftui and a willingness to learn additional tools as needed.",0,155
+job008,skill,kotlin,expected,"Candidates should demonstrate practical experience with android, push, kotlin, react-native, swiftui and a willingness to learn additional tools as needed.",0,155
+job008,skill,react-native,expected,"Candidates should demonstrate practical experience with android, push, kotlin, react-native, swiftui and a willingness to learn additional tools as needed.",0,155
+job008,skill,swiftui,expected,"Candidates should demonstrate practical experience with android, push, kotlin, react-native, swiftui and a willingness to learn additional tools as needed.",0,155
+job008,skill,communication,expected,"We expect strong communication, structured problem solving, and an ability to explain decisions with measurable impact.",417,537
+job008,skill,android,expected,"Candidates should demonstrate practical experience with android, push, kotlin, react-native, swiftui and a willingness to learn additional tools as needed.",1274,1430
+job008,skill,kotlin,expected,"Candidates should demonstrate practical experience with android, push, kotlin, react-native, swiftui and a willingness to learn additional tools as needed.",1274,1430
+job008,skill,react-native,expected,"Candidates should demonstrate practical experience with android, push, kotlin, react-native, swiftui and a willingness to learn additional tools as needed.",1274,1430
+job008,skill,swiftui,expected,"Candidates should demonstrate practical experience with android, push, kotlin, react-native, swiftui and a willingness to learn additional tools as needed.",1274,1430
+job009,skill,postgresql,expected,"Candidates should demonstrate practical experience with postgres, sql, microservices, python, asyncio and a willingness to learn additional tools as needed.",499,656
+job009,skill,sql,expected,"Candidates should demonstrate practical experience with postgres, sql, microservices, python, asyncio and a willingness to learn additional tools as needed.",499,656
+job009,skill,microservices,expected,"Candidates should demonstrate practical experience with postgres, sql, microservices, python, asyncio and a willingness to learn additional tools as needed.",499,656
+job009,skill,python,expected,"Candidates should demonstrate practical experience with postgres, sql, microservices, python, asyncio and a willingness to learn additional tools as needed.",499,656
+job009,skill,asyncio,expected,"Candidates should demonstrate practical experience with postgres, sql, microservices, python, asyncio and a willingness to learn additional tools as needed.",499,656
+job009,skill,communication,expected,"We expect strong communication, structured problem solving, and an ability to explain decisions with measurable impact.",1156,1276
+job010,skill,ssr,expected,"Candidates should demonstrate practical experience with ssr, typescript, css, webpack, tailwind and a willingness to learn additional tools as needed.",115,266
+job010,skill,typescript,expected,"Candidates should demonstrate practical experience with ssr, typescript, css, webpack, tailwind and a willingness to learn additional tools as needed.",115,266
+job010,skill,css,expected,"Candidates should demonstrate practical experience with ssr, typescript, css, webpack, tailwind and a willingness to learn additional tools as needed.",115,266
+job010,skill,webpack,expected,"Candidates should demonstrate practical experience with ssr, typescript, css, webpack, tailwind and a willingness to learn additional tools as needed.",115,266
+job010,skill,tailwind,expected,"Candidates should demonstrate practical experience with ssr, typescript, css, webpack, tailwind and a willingness to learn additional tools as needed.",115,266
+job010,skill,communication,expected,"We expect strong communication, structured problem solving, and an ability to explain decisions with measurable impact.",1017,1137
+job011,skill,communication,expected,"We expect strong communication, structured problem solving, and an ability to explain decisions with measurable impact.",498,618
+job011,skill,ios,expected,"Candidates should demonstrate practical experience with ios, swift, kotlin, appstore, push and a willingness to learn additional tools as needed.",856,1002
+job011,skill,swift,expected,"Candidates should demonstrate practical experience with ios, swift, kotlin, appstore, push and a willingness to learn additional tools as needed.",856,1002
+job011,skill,kotlin,expected,"Candidates should demonstrate practical experience with ios, swift, kotlin, appstore, push and a willingness to learn additional tools as needed.",856,1002
+job011,skill,appstore,expected,"Candidates should demonstrate practical experience with ios, swift, kotlin, appstore, push and a willingness to learn additional tools as needed.",856,1002

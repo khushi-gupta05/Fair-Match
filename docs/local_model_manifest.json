@@ -1,0 +1,17 @@
+{
+  "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+  "provisioned": "2026-12-06",
+  "files_sha256": {
+    "config.json": "301040dcdd830a1ae637029490265ad63ebd19742b902099947ce9620fe65da5",
+    "config_sentence_transformers.json": "9cb9e952254eac032af9a554e9bed94ee66bf551342bf1f0652b9523f5bd20fe",
+    "model.safetensors": "1377e9af0ca0b016a9f2aa584d6fc71ab3ea6804fae21ef9fb1416e2944057ac",
+    "modules.json": "5861cc45c276c15a212ad0a21a5a8664bb8ee0f70b1857d92a7f3e94df0f5d0e",
+    "README.md": "3fc756c24ada7da8ea723c13c19cba30b02a4fb22f358cd5b9262eba6a974a3b",
+    "sentence_bert_config.json": "5fee3fcdc4a727fad422f0fed0c867b0921eefa9051de221521956ed42eb4c19",
+    "tokenizer.json": "da0e79933b9ed51798a3ae27893d3c5fa4a201126cef75586296df9b4d2c62a0",
+    "tokenizer_config.json": "e9becfd25977397187a9f9359494ed9682d6f93bb58dda91da6cb36e02ef770e",
+    "1_Pooling/config.json": "bb80272f7adad76ce93073c25e18113ee66be1e91f60bcdd72aa41d05b28247e",
+    "2_Normalize/config.json": "46465f75bf7d0b90617a5f2cf64e9489d7da46d492a33a19340821899f004881"
+  },
+  "historical_training_revision_parity": "not verified; original project revision unpinned"
+}

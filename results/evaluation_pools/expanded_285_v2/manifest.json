@@ -1,0 +1,26 @@
+{
+    "protocol":  "fairmatch-pooled-v2-bulk-disclosed",
+    "date":  "2026-12-07",
+    "rows":  285,
+    "provenance_counts":  {
+                              "chatgpt_bulk_approved":  31,
+                              "chatgpt_individually_reviewed":  16,
+                              "retained_original":  238
+                          },
+    "inputs_sha256":  {
+                          "results/fairmatch_ranked_results.csv":  "8e823257ce744572ecaf43188fbed5c7843882191147db4c547b74319f3d730b",
+                          "results/diagnostics/phase8b2_partial_v3/remaining_31_review_approved.csv":  "0018cdf8cd50b48c2e31df5c2bfa114c08a2099ac3996e00199af265a85594e4",
+                          "docs/ANNOTATION_PROTOCOL_AMENDMENT_V2.md":  "2b9d03171fc0042a00e0775ee0404cac9dccf83f2e3fd0047c5a299347fc7938",
+                          "results/final/phase8b/merged_judgments.csv":  "ec9f11af7f8847befd42c55c208a9fb11e5a5622488c6688f9d43c8222d037ce",
+                          "results/diagnostics/phase8b2_partial_v3/rankings.csv":  "dc7f071615ca24e09d3ac6facc4324bf8a8410aea24cf27d056bb9102b5de736",
+                          "results/diagnostics/phase8b2_partial_v3/combined_47_approval_records.csv":  "9a229ffbcdeeac45db5591e5f1699f2da901b004382149457b47fd5b3ee4dd4f",
+                          "results/diagnostics/phase8b2_partial_v3/manual_review_priority_16_approved.csv":  "87a032b27980718b0855bf462ea2867062836dd349e737fa18a525f13f1ca173",
+                          "docs/annotation_protocol.md":  "7b1a6a18e4b76c531811aee107a92fa16d3e701601b40b4aa2b6945eb5ca5a0e"
+                      },
+    "outputs_sha256":  {
+                           "coverage.csv":  "b5c0b2b1c081e3296c6d0981a345a62b74641527d9a77ad247716db0b06d3376",
+                           "judgments.csv":  "65ba4ac8d896ba7266eba26ace6ecb1cd18050b6d0e2757b1b883d6fface9973"
+                       },
+    "comparative_experiments_run":  false,
+    "frozen":  true
+}

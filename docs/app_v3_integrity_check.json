@@ -1,0 +1,2090 @@
+[
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_133e269e1e99b412\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "data/pairs_longtext.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_133e269e1e99b412\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/fairmatch_ranked_results.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_133e269e1e99b412\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/model_score_comparison.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_133e269e1e99b412\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/fairmatch_human_relevance_template.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_133e269e1e99b412\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/fairmatch_human_annotation_sheet.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_133e269e1e99b412\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/fairmatch_pooled_annotation.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_133e269e1e99b412\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/fairmatch_pooled_annotation_completed.xlsx",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_133e269e1e99b412\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "notebooks/fairmatch_annotation_template.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_133e269e1e99b412\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/fairmatch_explainability_report.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_133e269e1e99b412\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/fairmatch_ranking_tradeoff.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_133e269e1e99b412\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/fairness_aware_comparison.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_133e269e1e99b412\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/ranking_tradeoff_results.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_133e269e1e99b412\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/transformer_fairness_results.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_133e269e1e99b412\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "notebooks/fairmatch_explainability_report.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_133e269e1e99b412\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "notebooks/fairness_utility_fairness_metrics.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_133e269e1e99b412\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "notebooks/proxy_ranking_evaluation.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_133e269e1e99b412\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "notebooks/three_model_proxy_evaluation.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_133e269e1e99b412\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "docs/phase1_decisions.json",
+        "matches":  false
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_133e269e1e99b412\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_133e269e1e99b412\\annotation_review_log.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_133e269e1e99b412\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_133e269e1e99b412\\excluded_unjudged_pairs.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_133e269e1e99b412\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_133e269e1e99b412\\judged_pool_coverage.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_133e269e1e99b412\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_133e269e1e99b412\\pooled_evaluation_dataset.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_133e269e1e99b412\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_133e269e1e99b412\\prediction_file_inventory.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_133e269e1e99b412\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_133e269e1e99b412\\validation_summary.json",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_3d94b55c6b87fae5\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "data/pairs_longtext.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_3d94b55c6b87fae5\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/fairmatch_ranked_results.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_3d94b55c6b87fae5\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/model_score_comparison.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_3d94b55c6b87fae5\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/fairmatch_human_relevance_template.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_3d94b55c6b87fae5\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/fairmatch_human_annotation_sheet.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_3d94b55c6b87fae5\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/fairmatch_pooled_annotation.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_3d94b55c6b87fae5\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/fairmatch_pooled_annotation_completed.xlsx",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_3d94b55c6b87fae5\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "notebooks/fairmatch_annotation_template.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_3d94b55c6b87fae5\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_3d94b55c6b87fae5\\annotation_join_report.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_3d94b55c6b87fae5\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_3d94b55c6b87fae5\\annotation_sample_header_repaired.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_3d94b55c6b87fae5\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_3d94b55c6b87fae5\\legacy_template_preserved_columns.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_3d94b55c6b87fae5\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_3d94b55c6b87fae5\\missing_fairness_annotations.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_3d94b55c6b87fae5\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_3d94b55c6b87fae5\\rating_overlap_review.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_3d94b55c6b87fae5\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_3d94b55c6b87fae5\\top10_judgment_coverage.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_3d94b55c6b87fae5\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_3d94b55c6b87fae5\\validation_summary.json",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_86c601b9a3b430aa\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "data/pairs_longtext.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_86c601b9a3b430aa\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/fairmatch_ranked_results.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_86c601b9a3b430aa\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/model_score_comparison.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_86c601b9a3b430aa\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/fairmatch_human_relevance_template.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_86c601b9a3b430aa\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/fairmatch_human_annotation_sheet.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_86c601b9a3b430aa\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/fairmatch_pooled_annotation.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_86c601b9a3b430aa\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/fairmatch_pooled_annotation_completed.xlsx",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_86c601b9a3b430aa\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "notebooks/fairmatch_annotation_template.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_86c601b9a3b430aa\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/fairmatch_explainability_report.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_86c601b9a3b430aa\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/fairmatch_ranking_tradeoff.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_86c601b9a3b430aa\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/fairness_aware_comparison.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_86c601b9a3b430aa\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/ranking_tradeoff_results.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_86c601b9a3b430aa\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/transformer_fairness_results.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_86c601b9a3b430aa\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "notebooks/fairmatch_explainability_report.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_86c601b9a3b430aa\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "notebooks/fairness_utility_fairness_metrics.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_86c601b9a3b430aa\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "notebooks/proxy_ranking_evaluation.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_86c601b9a3b430aa\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "notebooks/three_model_proxy_evaluation.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_86c601b9a3b430aa\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "docs/phase1_decisions.json",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_86c601b9a3b430aa\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_86c601b9a3b430aa\\annotation_review_log.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_86c601b9a3b430aa\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_86c601b9a3b430aa\\excluded_unjudged_pairs.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_86c601b9a3b430aa\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_86c601b9a3b430aa\\judged_pool_coverage.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_86c601b9a3b430aa\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_86c601b9a3b430aa\\pooled_evaluation_dataset.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_86c601b9a3b430aa\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_86c601b9a3b430aa\\prediction_file_inventory.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_86c601b9a3b430aa\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_86c601b9a3b430aa\\validation_summary.json",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_dc3710ec4ef92186\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "data/pairs_longtext.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_dc3710ec4ef92186\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/fairmatch_ranked_results.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_dc3710ec4ef92186\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/model_score_comparison.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_dc3710ec4ef92186\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/fairmatch_human_relevance_template.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_dc3710ec4ef92186\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/fairmatch_human_annotation_sheet.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_dc3710ec4ef92186\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/fairmatch_pooled_annotation.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_dc3710ec4ef92186\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/fairmatch_pooled_annotation_completed.xlsx",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_dc3710ec4ef92186\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "notebooks/fairmatch_annotation_template.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_dc3710ec4ef92186\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/fairmatch_explainability_report.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_dc3710ec4ef92186\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/fairmatch_ranking_tradeoff.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_dc3710ec4ef92186\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/fairness_aware_comparison.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_dc3710ec4ef92186\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/ranking_tradeoff_results.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_dc3710ec4ef92186\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/transformer_fairness_results.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_dc3710ec4ef92186\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "notebooks/fairmatch_explainability_report.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_dc3710ec4ef92186\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "notebooks/fairness_utility_fairness_metrics.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_dc3710ec4ef92186\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "notebooks/proxy_ranking_evaluation.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_dc3710ec4ef92186\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "notebooks/three_model_proxy_evaluation.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_dc3710ec4ef92186\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "docs/phase1_decisions.json",
+        "matches":  false
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_dc3710ec4ef92186\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_dc3710ec4ef92186\\annotation_review_log.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_dc3710ec4ef92186\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_dc3710ec4ef92186\\excluded_unjudged_pairs.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_dc3710ec4ef92186\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_dc3710ec4ef92186\\judged_pool_coverage.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_dc3710ec4ef92186\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_dc3710ec4ef92186\\pooled_evaluation_dataset.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_dc3710ec4ef92186\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_dc3710ec4ef92186\\prediction_file_inventory.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_dc3710ec4ef92186\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\audit\\phase1_dc3710ec4ef92186\\validation_summary.json",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\diagnostics\\phase8b2_partial_v3\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "src\\fairmatch\\hybrid_v3.py",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\diagnostics\\phase8b2_partial_v3\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "src\\fairmatch\\hybrid_v2.py",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\diagnostics\\phase8b2_partial_v3\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "src\\fairmatch\\hybrid.py",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\diagnostics\\phase8b2_partial_v3\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "src\\fairmatch\\explanations.py",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\diagnostics\\phase8b2_partial_v3\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "src\\fairmatch\\partial_audit.py",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\diagnostics\\phase8b2_partial_v3\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results\\fairmatch_ranked_results.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\diagnostics\\phase8b2_partial_v3\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results\\final\\phase8b\\merged_judgments.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\diagnostics\\phase8b2_partial_v3\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\diagnostics\\phase8b2_partial_v3\\scores.json",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\diagnostics\\phase8b2_partial_v3\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\diagnostics\\phase8b2_partial_v3\\job_requirements.json",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\diagnostics\\phase8b2_partial_v3\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\diagnostics\\phase8b2_partial_v3\\availability.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\diagnostics\\phase8b2_partial_v3\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\diagnostics\\phase8b2_partial_v3\\coverage.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\diagnostics\\phase8b2_partial_v3\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\diagnostics\\phase8b2_partial_v3\\rankings.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\diagnostics\\phase8b2_partial_v3\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\diagnostics\\phase8b2_partial_v3\\blinded_annotation.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\diagnostics\\phase8b2_partial_v3\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\diagnostics\\phase8b2_partial_v3\\PRIVATE_annotation_key.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\evaluation_pools\\expanded_285_v2\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/fairmatch_ranked_results.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\evaluation_pools\\expanded_285_v2\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/diagnostics/phase8b2_partial_v3/remaining_31_review_approved.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\evaluation_pools\\expanded_285_v2\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "docs/ANNOTATION_PROTOCOL_AMENDMENT_V2.md",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\evaluation_pools\\expanded_285_v2\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/final/phase8b/merged_judgments.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\evaluation_pools\\expanded_285_v2\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/diagnostics/phase8b2_partial_v3/rankings.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\evaluation_pools\\expanded_285_v2\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/diagnostics/phase8b2_partial_v3/combined_47_approval_records.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\evaluation_pools\\expanded_285_v2\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/diagnostics/phase8b2_partial_v3/manual_review_priority_16_approved.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\evaluation_pools\\expanded_285_v2\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "docs/annotation_protocol.md",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\evaluation_pools\\expanded_285_v2\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\evaluation_pools\\expanded_285_v2\\coverage.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\evaluation_pools\\expanded_285_v2\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\evaluation_pools\\expanded_285_v2\\judgments.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\explanations\\phase4_be06c41f0cf63999\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "data/pairs_longtext.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\explanations\\phase4_be06c41f0cf63999\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/fairness/phase3_cd1ea83243a73979/rankings.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\explanations\\phase4_be06c41f0cf63999\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "src/fairmatch/explanations.py",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\explanations\\phase4_be06c41f0cf63999\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "src/fairmatch/explanation_validation.py",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\explanations\\phase4_be06c41f0cf63999\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\explanations\\phase4_be06c41f0cf63999\\explanations.jsonl",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\explanations\\phase4_be06c41f0cf63999\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\explanations\\phase4_be06c41f0cf63999\\review_12_jobs.jsonl",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\explanations\\phase4_be06c41f0cf63999\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\explanations\\phase4_be06c41f0cf63999\\rank_changes.jsonl",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/ranking/phase2_a580d1bf1b3458d1/manifest.json",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/audit/phase1_86c601b9a3b430aa/manifest.json",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "data/pairs_longtext.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/fairmatch_ranked_results.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/model_score_comparison.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/fairmatch_human_relevance_template.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/fairmatch_human_annotation_sheet.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/fairmatch_pooled_annotation.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/fairmatch_pooled_annotation_completed.xlsx",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "notebooks/fairmatch_annotation_template.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/fairmatch_explainability_report.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/fairmatch_ranking_tradeoff.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/fairness_aware_comparison.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/ranking_tradeoff_results.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/transformer_fairness_results.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "notebooks/fairmatch_explainability_report.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "notebooks/fairness_utility_fairness_metrics.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "notebooks/proxy_ranking_evaluation.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "notebooks/three_model_proxy_evaluation.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "docs/phase1_decisions.json",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/audit/phase1_86c601b9a3b430aa/annotation_review_log.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/audit/phase1_86c601b9a3b430aa/excluded_unjudged_pairs.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/audit/phase1_86c601b9a3b430aa/judged_pool_coverage.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/audit/phase1_86c601b9a3b430aa/pooled_evaluation_dataset.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/audit/phase1_86c601b9a3b430aa/prediction_file_inventory.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/audit/phase1_86c601b9a3b430aa/validation_summary.json",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "docs/phase2_decisions.json",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "docs/EVALUATION_PROTOCOL.md",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "src/fairmatch/evaluation.py",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "src/fairmatch/evaluation_plots.py",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "src/fairmatch/data_validation.py",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/ranking/phase2_a580d1bf1b3458d1/FIGURE_CAPTIONS.md",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/ranking/phase2_a580d1bf1b3458d1/RESULTS.md",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/ranking/phase2_a580d1bf1b3458d1/figures/01_macro_metrics.pdf",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/ranking/phase2_a580d1bf1b3458d1/figures/01_macro_metrics.png",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/ranking/phase2_a580d1bf1b3458d1/figures/01_macro_metrics.svg",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/ranking/phase2_a580d1bf1b3458d1/figures/02_per_job_ndcg.pdf",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/ranking/phase2_a580d1bf1b3458d1/figures/02_per_job_ndcg.png",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/ranking/phase2_a580d1bf1b3458d1/figures/02_per_job_ndcg.svg",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/ranking/phase2_a580d1bf1b3458d1/figures/03_job_metric_differences.pdf",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/ranking/phase2_a580d1bf1b3458d1/figures/03_job_metric_differences.png",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/ranking/phase2_a580d1bf1b3458d1/figures/03_job_metric_differences.svg",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/ranking/phase2_a580d1bf1b3458d1/figures/04_pool_label_composition.pdf",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/ranking/phase2_a580d1bf1b3458d1/figures/04_pool_label_composition.png",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/ranking/phase2_a580d1bf1b3458d1/figures/04_pool_label_composition.svg",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/ranking/phase2_a580d1bf1b3458d1/figures/05_ranked_relevance.pdf",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/ranking/phase2_a580d1bf1b3458d1/figures/05_ranked_relevance.png",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/ranking/phase2_a580d1bf1b3458d1/figures/05_ranked_relevance.svg",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/ranking/phase2_a580d1bf1b3458d1/figures/06_paired_bootstrap.pdf",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/ranking/phase2_a580d1bf1b3458d1/figures/06_paired_bootstrap.png",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/ranking/phase2_a580d1bf1b3458d1/figures/06_paired_bootstrap.svg",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/ranking/phase2_a580d1bf1b3458d1/macro_metrics.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/ranking/phase2_a580d1bf1b3458d1/paired_comparison.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/ranking/phase2_a580d1bf1b3458d1/per_job_differences.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/ranking/phase2_a580d1bf1b3458d1/per_job_metrics.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/ranking/phase2_a580d1bf1b3458d1/ranked_judged_pairs.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/ranking/phase2_a580d1bf1b3458d1/summary.json",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "docs/phase3_decisions.json",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "docs/fairness_protocol.md",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "notebooks/01_dataset_analysis.ipynb",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "code_sha256",
+        "path":  "src/fairmatch/fairness.py",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "code_sha256",
+        "path":  "src/fairmatch/reranking.py",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "code_sha256",
+        "path":  "src/fairmatch/fairness_evaluation.py",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "code_sha256",
+        "path":  "src/fairmatch/fairness_plots.py",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "code_sha256",
+        "path":  "src/fairmatch/evaluation.py",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "code_sha256",
+        "path":  "src/fairmatch/data_validation.py",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\FIGURE_CAPTIONS.md",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\RESULTS.md",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\fairness_macro.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\fairness_per_job.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\figures\\01_group_availability.pdf",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\figures\\01_group_availability.png",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\figures\\01_group_availability.svg",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\figures\\02_full_population_fairness.pdf",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\figures\\02_full_population_fairness.png",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\figures\\02_full_population_fairness.svg",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\figures\\03_pooled_utility.pdf",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\figures\\03_pooled_utility.png",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\figures\\03_pooled_utility.svg",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\figures\\04_pooled_tradeoffs.pdf",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\figures\\04_pooled_tradeoffs.png",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\figures\\04_pooled_tradeoffs.svg",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\figures\\05_historical_ordering.pdf",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\figures\\05_historical_ordering.png",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\figures\\05_historical_ordering.svg",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\figures\\06_category_exposure.pdf",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\figures\\06_category_exposure.png",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\figures\\06_category_exposure.svg",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\figures\\07_judgment_coverage.pdf",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\figures\\07_judgment_coverage.png",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\figures\\07_judgment_coverage.svg",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\group_metrics.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\historical_variants.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\judgment_coverage.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\paired_utility_changes.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\population_groups.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\quota_diagnostics.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\rankings.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\summary.json",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\unjudged_selected_pairs.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\utility_macro.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\fairness\\phase3_cd1ea83243a73979\\utility_per_job.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results\\readiness\\phase8a\\completed_annotation.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results\\readiness\\phase8a\\manifest.json",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "src\\fairmatch\\final_experiments.py",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "docs\\EVALUATION_PROTOCOL.md",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b\\component_availability.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b\\coverage.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b\\fairness_per_job.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b\\group_metrics.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b\\merged_judgments.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b\\paired_changes.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b\\pooled_utility.pdf",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b\\pooled_utility.png",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b\\pooled_utility.svg",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b\\rankings.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b\\tradeoffs.pdf",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b\\tradeoffs.png",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b\\tradeoffs.svg",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b\\utility_macro.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b\\utility_per_job.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b\\validated_annotations.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results\\fairmatch_ranked_results.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results\\diagnostics\\phase8b2_partial_v3\\remaining_31_review_approved.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "docs\\ANNOTATION_PROTOCOL_AMENDMENT_V2.md",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results\\final\\phase8b\\merged_judgments.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results\\diagnostics\\phase8b2_partial_v3\\rankings.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results\\diagnostics\\phase8b2_partial_v3\\combined_47_approval_records.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results\\diagnostics\\phase8b2_partial_v3\\manual_review_priority_16_approved.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "docs\\annotation_protocol.md",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results\\evaluation_pools\\expanded_285_v2\\coverage.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results\\evaluation_pools\\expanded_285_v2\\judgments.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "src\\fairmatch\\hybrid_v3.py",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "src\\fairmatch\\hybrid_v2.py",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "src\\fairmatch\\hybrid.py",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "src\\fairmatch\\explanations.py",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "src\\fairmatch\\partial_audit.py",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results\\diagnostics\\phase8b2_partial_v3\\scores.json",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results\\diagnostics\\phase8b2_partial_v3\\job_requirements.json",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results\\diagnostics\\phase8b2_partial_v3\\availability.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results\\diagnostics\\phase8b2_partial_v3\\coverage.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results\\diagnostics\\phase8b2_partial_v3\\blinded_annotation.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results\\diagnostics\\phase8b2_partial_v3\\PRIVATE_annotation_key.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results\\readiness\\phase8a\\completed_annotation.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results\\readiness\\phase8a\\manifest.json",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "src\\fairmatch\\final_experiments.py",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "docs\\EVALUATION_PROTOCOL.md",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results\\final\\phase8b\\component_availability.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results\\final\\phase8b\\coverage.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results\\final\\phase8b\\fairness_per_job.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results\\final\\phase8b\\group_metrics.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results\\final\\phase8b\\paired_changes.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results\\final\\phase8b\\pooled_utility.pdf",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results\\final\\phase8b\\pooled_utility.png",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results\\final\\phase8b\\pooled_utility.svg",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results\\final\\phase8b\\rankings.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results\\final\\phase8b\\tradeoffs.pdf",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results\\final\\phase8b\\tradeoffs.png",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results\\final\\phase8b\\tradeoffs.svg",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results\\final\\phase8b\\utility_macro.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results\\final\\phase8b\\utility_per_job.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results\\final\\phase8b\\validated_annotations.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "src\\fairmatch\\evaluate_v3.py",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\per_job.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\aggregate.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\rankings.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\coverage.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\metric_differences.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\ranking_changes.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\final\\phase8b2_v3_comparison\\RESULTS.md",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/audit/phase1_86c601b9a3b430aa/manifest.json",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "data/pairs_longtext.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/fairmatch_ranked_results.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/model_score_comparison.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/fairmatch_human_relevance_template.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/fairmatch_human_annotation_sheet.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/fairmatch_pooled_annotation.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/fairmatch_pooled_annotation_completed.xlsx",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "notebooks/fairmatch_annotation_template.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/fairmatch_explainability_report.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/fairmatch_ranking_tradeoff.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/fairness_aware_comparison.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/ranking_tradeoff_results.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/transformer_fairness_results.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "notebooks/fairmatch_explainability_report.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "notebooks/fairness_utility_fairness_metrics.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "notebooks/proxy_ranking_evaluation.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "notebooks/three_model_proxy_evaluation.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "docs/phase1_decisions.json",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/audit/phase1_86c601b9a3b430aa/annotation_review_log.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/audit/phase1_86c601b9a3b430aa/excluded_unjudged_pairs.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/audit/phase1_86c601b9a3b430aa/judged_pool_coverage.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/audit/phase1_86c601b9a3b430aa/pooled_evaluation_dataset.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/audit/phase1_86c601b9a3b430aa/prediction_file_inventory.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "results/audit/phase1_86c601b9a3b430aa/validation_summary.json",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "docs/phase2_decisions.json",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "inputs_sha256",
+        "path":  "docs/EVALUATION_PROTOCOL.md",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "code_sha256",
+        "path":  "src/fairmatch/evaluation.py",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "code_sha256",
+        "path":  "src/fairmatch/evaluation_plots.py",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "code_sha256",
+        "path":  "src/fairmatch/data_validation.py",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\FIGURE_CAPTIONS.md",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\RESULTS.md",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\figures\\01_macro_metrics.pdf",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\figures\\01_macro_metrics.png",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\figures\\01_macro_metrics.svg",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\figures\\02_per_job_ndcg.pdf",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\figures\\02_per_job_ndcg.png",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\figures\\02_per_job_ndcg.svg",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\figures\\03_job_metric_differences.pdf",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\figures\\03_job_metric_differences.png",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\figures\\03_job_metric_differences.svg",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\figures\\04_pool_label_composition.pdf",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\figures\\04_pool_label_composition.png",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\figures\\04_pool_label_composition.svg",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\figures\\05_ranked_relevance.pdf",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\figures\\05_ranked_relevance.png",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\figures\\05_ranked_relevance.svg",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\figures\\06_paired_bootstrap.pdf",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\figures\\06_paired_bootstrap.png",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\figures\\06_paired_bootstrap.svg",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\macro_metrics.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\paired_comparison.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\per_job_differences.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\per_job_metrics.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\ranked_judged_pairs.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\ranking\\phase2_a580d1bf1b3458d1\\summary.json",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\readiness\\phase8a\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\readiness\\phase8a\\PRIVATE_annotation_key.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\readiness\\phase8a\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\readiness\\phase8a\\blinded_annotation.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\readiness\\phase8a\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\readiness\\phase8a\\coverage.csv",
+        "matches":  true
+    },
+    {
+        "manifest":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\readiness\\phase8a\\manifest.json",
+        "section":  "outputs_sha256",
+        "path":  "C:\\Users\\krish\\OneDrive - galgotiasuniversity.edu.in\\Desktop\\Fair Match\\results\\readiness\\phase8a\\rankings.csv",
+        "matches":  true
+    }
+]

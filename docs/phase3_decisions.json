@@ -1,0 +1,22 @@
+{
+  "protocol_id": "fairmatch-phase3-v1",
+  "phase3_authorized": true,
+  "approval_source": "Owner explicitly approved Phase 3 only on 2 December 2026",
+  "primary_objective": "relevance_baseline",
+  "comparisons_approved": true,
+  "decision_date": "2026-12-04",
+  "decision": "Original relevance ranking remains primary. Equal and proportional allocation are separate exploratory mitigation experiments, neither a default selection policy. School group is not qualification. Label legitimacy remains unverified.",
+  "group_definitions": "Pending verification; use dataset encoding only: A=1, B/C/D=0",
+  "phase2_run": "results/ranking/phase2_a580d1bf1b3458d1",
+  "models": ["TF-IDF", "Transformer"],
+  "policies": ["baseline", "equal", "proportional"],
+  "selection_cutoff": 10,
+  "diagnostic_cutoffs": [5, 10],
+  "canonical_algorithm": "quota-score-order-v1",
+  "exposure_discount": "1/log2(rank+1), zero beyond diagnostic cutoff",
+  "labels": "Unchanged Gemini-generated judgments reviewed and approved by the researcher",
+  "utility_universe": "197-pair judged pool, independently reranked within each job",
+  "full_population_utility": "Not estimable with current judgments; coverage only",
+  "bootstrap": {"replicates": 10000, "seed": 20261202, "unit": "paired job", "interval": "95% percentile, descriptive"},
+  "phase4_authorized": false
+}

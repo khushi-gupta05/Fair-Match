@@ -1,0 +1,22 @@
+{
+  "protocol_id": "fairmatch-pooled-v1",
+  "approval_date": "2026-12-01",
+  "approval_source": "Project owner instruction: FAIRMatch Phase 1 Dataset, Annotation Protocol and Prediction Pipeline Validation (Pasted text #1)",
+  "annotation_provenance": "Gemini-generated relevance judgments that were subsequently reviewed and approved by the project researcher.",
+  "reviewer": "project researcher (owner declaration)",
+  "independent_multi_annotator_process": false,
+  "original_gemini_prompt_available": false,
+  "approved_workbook_sha256": "884133ada0de3cdae8f2a893d76c83b60fe248d845058f8414cc1118b7a2138d",
+  "valid_labels": [0, 1, 2, 3],
+  "label_transformation": "identity",
+  "binary_relevance_threshold": 2,
+  "evaluation_universe": "judged_pool_per_job",
+  "flagged_labels_policy": "retain approved workbook labels unchanged; record unresolved concerns separately",
+  "workflow_correction_date": "2026-12-01",
+  "workflow_correction_source": "Owner correction: do not block development because research papers are unavailable",
+  "development_basis": ["existing implementation", "dataset", "project objectives", "documented requirements"],
+  "research_documents_required_for_development": false,
+  "research_document_alignment": "Pending verification",
+  "paper_policy": "Write the final paper from the implemented system and verified results; compare IPR-I scope later",
+  "phase_2_execution_authorized": false
+}

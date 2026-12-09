@@ -1,0 +1,20 @@
+{
+    "date":  "2026-12-07",
+    "completed_file":  "blinded_annotation_v3_completed.csv",
+    "sha256":  "a02489aef6b5ac66c7b77c01f02a25921bc31bd8a3f5a1589208336d3022f43f",
+    "rows":  47,
+    "unique_ids":  47,
+    "template_texts_match":  true,
+    "valid_labels":  true,
+    "label_counts":  {
+                         "2":  38,
+                         "3":  8,
+                         "1":  1,
+                         "0":  0
+                     },
+    "overlap_with_previous_238":  0,
+    "annotator_id_blank":  47,
+    "provenance":  "Awaiting clarification for this batch",
+    "merged":  false,
+    "experiments_run":  false
+}

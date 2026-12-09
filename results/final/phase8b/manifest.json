@@ -1,0 +1,57 @@
+{
+  "annotation_approval": "Owner personally reviewed and approved Gemini-assisted labels, 2026-12-07",
+  "annotator_id": "gemini_assisted_human_reviewed",
+  "judgments": 238,
+  "weights": {
+    "hybrid": {
+      "semantic": 0.6,
+      "skills": 0.2,
+      "experience": 0.15,
+      "qualifications": 0.05
+    },
+    "hybrid_structured_heavier": {
+      "semantic": 0.4,
+      "skills": 0.3,
+      "experience": 0.225,
+      "qualifications": 0.075
+    },
+    "hybrid_semantic_heavier": {
+      "semantic": 0.8,
+      "skills": 0.1,
+      "experience": 0.075,
+      "qualifications": 0.025
+    }
+  },
+  "seed": 20261206,
+  "bootstrap": 10000,
+  "inputs_sha256": {
+    "results\\readiness\\phase8a\\completed_annotation.csv": "2edeec35c37b8c5b04a4dfbc4fc9a3883d54454a78cb160ec080abec68989551",
+    "results\\readiness\\phase8a\\manifest.json": "e8639991299a2c0128333d8fe89f44893db0ec7b7d6ee4f61b85431cef19d08f",
+    "src\\fairmatch\\final_experiments.py": "3067d18f5bdd07e61ed7d03a44cb03d50a90928d921271527e12d1a6976cec42",
+    "docs\\EVALUATION_PROTOCOL.md": "4607f7d6b152fac7a5e40d3b29bb5c6c55821152a9f1c6352cfa98d054a63d9a"
+  },
+  "outputs_sha256": {
+    "component_availability.csv": "23a21a8dc359de04144e90990e6375eadcb5457e0f8b0abb26f2bead366d5f43",
+    "coverage.csv": "f5e8795bcea935fec75fc9e7ea45a3c668c57eb20dff6683b0934a3920c83690",
+    "fairness_per_job.csv": "7afd517ce760c669abec6ae564ae467f8a353eda99c558fc8cae37fef8f975be",
+    "group_metrics.csv": "506111713ac7c4a9ab50a219296ef59907a9c079cdc7a90b50fb5a4d52df36bb",
+    "merged_judgments.csv": "ec9f11af7f8847befd42c55c208a9fb11e5a5622488c6688f9d43c8222d037ce",
+    "paired_changes.csv": "c04f46baacbc7aae8472b8cc7d1ddf46b9a08e95bb23eb28988ef4b18ccdde35",
+    "pooled_utility.pdf": "fcd45e2a29ef17abf035940b8fd1e5cb24db49e675bd889d954e5b7fea439364",
+    "pooled_utility.png": "4bcdc2fc21aa31ca0e47247c03b3f9c5f85f9602765f85f3e4ccdfee244b773b",
+    "pooled_utility.svg": "9f582372b3bd38c406ec69c68110aba879a7443071091fbae1b6835aca9dcde1",
+    "rankings.csv": "ee69050a99ac9cb5b38464acd448297a4df4d3979f6fd36af3473bb2d5af1b8f",
+    "tradeoffs.pdf": "c4d621139f4ae9be7a32b0f8c98ac3d19e4ef5924a6727d776e4856478b14fcc",
+    "tradeoffs.png": "d1d628e8e0acf170afce744f316bab74c962f9d28cea17b3251bfe97a99c81cd",
+    "tradeoffs.svg": "2b71b587253b959ef7f6e5eca57c05ecb38f428d25bef3332ca0f8fd72024ce7",
+    "utility_macro.csv": "7ae076378ab2c00dedbcc94d18bfb9670207d41b25b4668809a908a0bc2eff49",
+    "utility_per_job.csv": "edaf787c6e9a6e9fd9132d6567efdee941afd102d47dd11902155b0a59b91599",
+    "validated_annotations.csv": "fb1c40738a5836d39050334f836f1081872b5e58895f0876a2871894e41819c5"
+  },
+  "limitations": [
+    "Educational information visible in text; not group-blinded",
+    "No independent human ground truth",
+    "School group legitimacy unverified",
+    "Full fairness and pooled utility are separate universes"
+  ]
+}

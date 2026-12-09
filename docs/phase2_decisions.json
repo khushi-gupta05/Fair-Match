@@ -1,0 +1,20 @@
+{
+  "protocol_id": "fairmatch-phase2-pooled-v1",
+  "approval_date": "2026-12-01",
+  "approval_source": "Owner explicitly approved Phase 2 only, requesting P@5/10, pooled Recall@5/10, MRR and nDCG@5/10 with visible paper-ready figures",
+  "phase1_snapshot": "results/audit/phase1_86c601b9a3b430aa",
+  "models": ["TF-IDF", "Transformer"],
+  "cutoffs": [5, 10],
+  "binary_threshold": 2,
+  "ndcg_gain": "2^relevance - 1",
+  "universe": "same judged pool per job",
+  "ties": "descending score, ascending original model rank, ascending candidate_id",
+  "aggregation": "macro over identical eligible jobs per metric",
+  "bootstrap": {"unit": "job", "paired": true, "replicates": 10000, "seed": 20261201, "interval": "95% percentile, linear interpolation"},
+  "bootstrap_status": "descriptive uncertainty for this 12-job pooled sample; no population-generalization or multiple-testing claim",
+  "labels": "unchanged Gemini-generated judgments reviewed and approved by the project researcher; retain flagged pairs",
+  "new_baselines": false,
+  "model_inference": false,
+  "fairness_experiments": false,
+  "phase3_authorized": false
+}
